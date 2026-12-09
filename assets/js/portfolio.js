@@ -70,12 +70,17 @@
   }
 
   // 라이트박스 (마우스 + 키보드 Enter/Space 지원)
-  document.querySelectorAll("figure[data-lb]").forEach(function (fig) {
-    if (!fig.hasAttribute("tabindex")) fig.setAttribute("tabindex", "0");
-    if (!fig.hasAttribute("role")) fig.setAttribute("role", "button");
-    var caption = fig.querySelector("figcaption");
-    if (!fig.hasAttribute("aria-label") && caption) {
-      fig.setAttribute("aria-label", caption.textContent.trim() + " 크게 보기");
+  document.querySelectorAll("[data-lb]").forEach(function (el) {
+    if (el.matches("figure")) {
+      if (!el.hasAttribute("tabindex")) el.setAttribute("tabindex", "0");
+      if (!el.hasAttribute("role")) el.setAttribute("role", "button");
+      var caption = el.querySelector("figcaption");
+      if (!el.hasAttribute("aria-label") && caption) {
+        el.setAttribute("aria-label", caption.textContent.trim() + " 크게 보기");
+      }
+    } else if (!el.textContent.trim() && !el.hasAttribute("aria-label")) {
+      var childImg = el.querySelector("img");
+      if (childImg && childImg.alt) el.setAttribute("aria-label", childImg.alt + " 크게 보기");
     }
   });
 
