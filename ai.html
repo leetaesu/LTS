@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI 업무 자동화 · 이태수 포트폴리오</title>
-<meta name="description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 영상 제작까지 직접 개발한 AI 자동화 도구 8종과 출간 전자책.">
+<title>AI 에이전트 · 자동화 아키텍처 · 이태수 포트폴리오</title>
+<meta name="description" content="화면 구현, 픽셀·접근성·다국어 QA, 모션과 영상 제작까지 직접 설계·구축한 AI 에이전트 8종과 출간 서적.">
 <meta name="theme-color" content="#0d0e13">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI 업무 자동화 · 이태수 포트폴리오">
-<meta property="og:description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 영상 제작까지 직접 개발한 AI 자동화 도구 8종과 출간 전자책.">
+<meta property="og:title" content="AI 에이전트 · 자동화 아키텍처 · 이태수 포트폴리오">
+<meta property="og:description" content="화면 구현, 픽셀·접근성·다국어 QA, 모션과 영상 제작까지 직접 설계·구축한 AI 에이전트 8종과 출간 서적.">
 <link rel="icon" href="assets/images/ico_ts.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
@@ -25,39 +25,43 @@
   <button class="theme" type="button" id="theme" aria-label="화면 밝기 전환"><span class="t-dark">☀ 밝게</span><span class="t-light">☾ 어둡게</span></button>
   <a class="nav__cta" href="mailto:dlxotniocu@naver.com">연락하기</a>
 </div></header>
-<main class="wrap" id="main" tabindex="-1">
-
+<main id="main" tabindex="-1">
+<div class="wrap">
 <section class="phero ai">
-  <div class="eyebrow v">프론트엔드 · AI 업무 자동화</div>
-  <h1>화면 구현부터 검수·영상까지, 직접 만든 AI 도구 8종</h1>
-  <p class="sub">프론트엔드 실무에서 반복하던 화면 구현, 픽셀·접근성·다국어 검수, 모션과 영상 제작 과정을 직접 사용할 수 있는 로컬 자동화 도구로 구축했습니다.</p>
-  <div class="tags"><span class="tag">작업 자동화 프로그램 설계·개발</span><span class="tag">AI에게 일을 맡기는 지시문(프롬프트) 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">빌드·픽셀·접근성·다국어 자동 검사</span><span class="tag">내 PC에서 실행</span></div>
+  <div class="eyebrow v">프론트엔드 · AI 엔지니어링</div>
+  <h1>화면 구현부터 QA·영상까지, 직접 설계한 AI 에이전트 8종</h1>
+  <p class="sub">프론트엔드 실무에서 반복되는 UI 구현, 시안·접근성·다국어 품질 검수, 모션 및 영상 제작 공정을 로컬 환경에서 독립 구동되는 전담 AI 에이전트와 스튜디오로 구축했습니다.</p>
+  <div class="tags"><span class="tag">AI 에이전트 아키텍처 설계</span><span class="tag">LLM 프롬프트 · 가드레일 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">Playwright · 픽셀 · WCAG · 다국어 자동 QA</span><span class="tag">로컬 CLI · 샌드박스 안전 실행</span></div>
   <ul class="metrics">
-    <li class="metric"><b>8개</b><span>자체 제작 AI 자동화 도구</span></li>
-    <li class="metric"><b>1,725종</b><span>모션 샘플 · 11종 코드 내보내기</span></li>
-    <li class="metric"><b>3중 검수</b><span>시안 픽셀 · 접근성(WCAG) · 7개 로케일 UI</span></li>
+    <li class="metric"><b>8종</b><span>자체 구축 AI 에이전트·스튜디오</span></li>
+    <li class="metric"><b>1,725종</b><span>인터랙션 · 11종 프레임워크 내보내기</span></li>
+    <li class="metric"><b>3중 QA</b><span>시안 픽셀 · 접근성(WCAG) · 7개 로케일 UI</span></li>
     <li class="metric"><b>14개 실</b><span>AI 스튜디오 협업 · 9:16 실시간 제작</span></li>
   </ul>
 </section>
+</div>
 
 <div id="ai-tab-anchor" aria-hidden="true"></div>
 <div class="ai-tabs-wrap" id="ai-tabs-wrap">
-  <div class="ai-tabs" id="ai-tabs" role="tablist" aria-label="AI 자동화 섹션 탭">
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-videos" data-tab-target="videos" aria-selected="true" aria-controls="panel-videos">실행 영상 · 화면 <span class="ai-tab__cnt">8</span></button>
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-usage" data-tab-target="usage" aria-selected="false" aria-controls="panel-usage">사용 방법 <span class="ai-tab__cnt">5</span></button>
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-flow" data-tab-target="flow" aria-selected="false" aria-controls="panel-flow">일하는 흐름 · 원칙</button>
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-details" data-tab-target="details" aria-selected="false" aria-controls="panel-details">프로그램 상세 <span class="ai-tab__cnt">8+1</span></button>
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-books" data-tab-target="books" aria-selected="false" aria-controls="panel-books">전자책 · 제작물 <span class="ai-tab__cnt">5</span></button>
-    <button class="ai-tab" type="button" role="tab" id="tab-btn-all" data-tab-target="all" aria-selected="false">전체 보기</button>
+  <div class="wrap">
+    <div class="ai-tabs" id="ai-tabs" role="tablist" aria-label="AI 에이전트 아키텍처 섹션 탭">
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-videos" data-tab-target="videos" aria-selected="true" aria-controls="panel-videos">실행 영상 · 화면 <span class="ai-tab__cnt">8</span></button>
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-usage" data-tab-target="usage" aria-selected="false" aria-controls="panel-usage">실행 게이트 <span class="ai-tab__cnt">5</span></button>
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-flow" data-tab-target="flow" aria-selected="false" aria-controls="panel-flow">파이프라인 · 원칙</button>
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-details" data-tab-target="details" aria-selected="false" aria-controls="panel-details">아키텍처 상세 <span class="ai-tab__cnt">8+1</span></button>
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-books" data-tab-target="books" aria-selected="false" aria-controls="panel-books">출간 서적 · 프로젝트 <span class="ai-tab__cnt">5</span></button>
+      <button class="ai-tab" type="button" role="tab" id="tab-btn-all" data-tab-target="all" aria-selected="false">전체 보기</button>
+    </div>
   </div>
 </div>
 
+<div class="wrap">
 <div class="ai-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-btn-videos" data-tab-panel="videos">
 <section class="section ai-tools" id="ai-tools" aria-labelledby="tool-heading">
   <div class="head" style="margin-bottom:8px">
     <div>
-      <h2 class="h2" id="tool-heading">AI 도구 실행 영상</h2>
-      <p class="lead">도구를 선택하면 실제 대시보드 구동 화면과 작업 흐름을 영상으로 확인할 수 있습니다.</p>
+      <h2 class="h2" id="tool-heading">AI 에이전트 실행 영상</h2>
+      <p class="lead">에이전트를 선택하면 실제 대시보드 구동 화면과 파이프라인 실행 흐름을 확인할 수 있습니다.</p>
     </div>
     <div class="chips" data-filter-group="#tool-grid">
       <button class="chip on v" data-f="all" type="button">전체 8</button>
@@ -224,9 +228,9 @@
 
 <div class="ai-panel" id="panel-usage" role="tabpanel" aria-labelledby="tab-btn-usage" data-tab-panel="usage" hidden>
 <section class="section" id="ai-usage">
-  <div class="eyebrow v">사용 방법</div>
-  <h2 class="h2">이렇게 사용합니다</h2>
-  <p class="lead">프로그램마다 넣고 → 확인하고 → 만들고 → 받는 네 단계로 쓰도록 만들었습니다. 사람이 승인하기 전에는 아무것도 바꾸지 않고, 끝나면 검사 결과를 먼저 보여 줍니다.</p>
+  <div class="eyebrow v">실행 게이트</div>
+  <h2 class="h2">에이전트 실행 · 승인 워크플로우</h2>
+  <p class="lead">모든 에이전트는 입력 → 검증·승인 → 생성 → 리포트 4단계 게이트로 동작하며, 승인 전에는 대상 저장소 코드를 수정하지 않습니다.</p>
   <div class="usage">
     <article class="use">
       <header class="use__head"><div><span class="use__name">Publishing Agent</span><h3>디자인 시안만 올리면 화면 코드가 나옵니다</h3></div><span class="badge v">운영 중</span></header>
@@ -258,9 +262,9 @@
 
 <div class="ai-panel" id="panel-flow" role="tabpanel" aria-labelledby="tab-btn-flow" data-tab-panel="flow" hidden>
 <section class="section ai-page" id="ai-flow">
-  <div class="eyebrow v">작업 흐름</div>
-  <h2 class="h2">8개 도구가 이어지는 작업 흐름</h2>
-  <p class="lead">화면 구현부터 모션·자산, 3중 품질 검수, 소개 영상 제작까지 단계마다 전담 도구가 결과를 검증하고 다음 단계로 넘깁니다.</p>
+  <div class="eyebrow v">엔지니어링 파이프라인</div>
+  <h2 class="h2">8종 에이전트 통합 작업 흐름</h2>
+  <p class="lead">화면 구현부터 모션·자산, 3중 품질 검수, 영상 제작까지 단계별 전담 에이전트가 결과를 검증하고 다음 공정으로 연계합니다.</p>
   <div class="loop" style="margin-top:24px">
     <div class="stage"><span class="no">01</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></span><strong>화면 구현</strong><span class="ag">Publishing · Frontend</span><span class="kr">퍼블리싱 · 프론트 자동화</span>
       <span class="io"><i>입력</i>디자인 시안 · 화면 명세서</span><span class="io"><i>결과</i>Vue · React · HTML + Mock API</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
@@ -277,13 +281,13 @@
 <section class="section ai-page" id="ai-principles">
   <div class="eyebrow v">신뢰 기준</div>
   <h2 class="h2" style="margin-bottom:24px">믿고 쓸 수 있게 만든 방식</h2>
-  <ul class="principles"><li><b>검증 우선</b><span>프로그램이 정상 종료됐다는 사실만으로 성공이라 보지 않고 빌드·픽셀·WCAG·다국어 결과 파일로 확인합니다. 실행하지 못한 검사는 '통과'가 아니라 '미실행'으로 분리 보고합니다.</span></li><li><b>기존 프로젝트 보호</b><span>승인된 범위 밖의 변경, 이미 수정 중이던 파일, 패키지·잠금 파일은 건드리지 않으며 검수 도구는 읽기 전용으로만 열람합니다.</span></li><li><b>안전한 실행</b><span>내 PC(127.0.0.1)에서만 열고, 비밀번호·키·개인정보를 코드와 기록에 남기지 않습니다.</span></li></ul>
+  <ul class="principles"><li><b>검증 우선 (Zero False-Pass)</b><span>프로세스가 정상 종료됐다는 사실만으로 성공으로 간주하지 않고 빌드·픽셀·WCAG·다국어 결과 파일로 확인합니다. 실행하지 못한 검사는 '통과'가 아닌 '미실행'으로 분리 보고합니다.</span></li><li><b>대상 프로젝트 격리</b><span>승인된 범위 밖의 변경, 이미 작업 중이던 파일, 패키지·잠금 파일은 수정하지 않으며 검수 에이전트는 읽기 전용으로만 열람합니다.</span></li><li><b>로컬 보안 · 샌드박스</b><span>로컬 루프백(127.0.0.1)에서만 구동하며, 비밀번호·인증 키·개인정보를 코드와 실행 로그에 남기지 않습니다.</span></li></ul>
 </section>
 
 <section class="section ai-page" id="ai-craft">
-  <div class="eyebrow v">한 사람의 작업 범위</div>
-  <h2 class="h2">한 명으로 충분한 이유</h2>
-  <p class="lead">시안을 받은 시점부터 화면이 동작하고 검수·영상으로 정리되는 전 과정을 혼자 이어서 수행합니다.</p>
+  <div class="eyebrow v">단일 엔지니어 공정 커버리지</div>
+  <h2 class="h2">프론트엔드 전 공정을 아우르는 역량</h2>
+  <p class="lead">시안을 받은 시점부터 컴포넌트 아키텍처, Mock 연동, 다중 QA 검수, 영상 문서화까지 단일 흐름으로 완결합니다.</p>
   <ul class="craft" style="margin-top:24px"><li data-n="01"><b>퍼블리싱</b><span>HTML·SCSS 퍼블리싱, 웹 표준·접근성·반응형·크로스브라우징</span></li><li data-n="02"><b>프론트 개발</b><span>Vue 3 중심 SPA, 컴포넌트 설계, 상태 관리, REST API 연동</span></li><li data-n="03"><b>모션 · 벡터 · 영상</b><span>1,725종 인터랙션, Lottie · dotLottie 벡터 모션, 9:16 쇼츠 제작 파이프라인</span></li><li data-n="04"><b>임시 서버(Mock API)</b><span>서버 없이 화면 완성, Node로 임시 API 서버 직접 구현</span></li><li data-n="05"><b>자동 검수 · 문서</b><span>시안 픽셀 비교, WCAG 접근성 진단, 7개 로케일 검수, 가이드 문서화</span></li>
     <li data-n="+"><b>백엔드 (초급)</b><span>백엔드는 VO·DTO 정의와 API 연동까지 직접 다룹니다. Node 기반 API 서버(회원·예약·결제 모의·환불·후기)를 구현했고, Spring Boot 구조 설계도 진행하고 있습니다.</span></li></ul>
 </section>
@@ -291,21 +295,21 @@
 
 <div class="ai-panel" id="panel-details" role="tabpanel" aria-labelledby="tab-btn-details" data-tab-panel="details" hidden>
 <section class="section" id="ai-details">
-  <div class="eyebrow v">프로그램 구성</div>
-  <h2 class="h2" style="margin-bottom:24px">자동화 프로그램 8종 상세</h2>
+  <div class="eyebrow v">시스템 상세 구성</div>
+  <h2 class="h2" style="margin-bottom:24px">AI 에이전트 8종 아키텍처 상세</h2>
   <div class="grid2">
     <article class="bp">
       <div class="bp__top"><span>Publishing Agent</span><span class="badge v">운영 중</span></div>
-      <h3>퍼블리싱 자동화 프로그램</h3><div class="role">디자인 시안 → 화면 코드</div>
-      <p class="s">디자인 이미지를 올리면 기존 프로젝트의 구조와 규칙에 맞는 화면 코드를 만들고 검사합니다.</p>
+      <h3>퍼블리싱 자동화 에이전트</h3><div class="role">디자인 시안 → 프레임워크 화면 코드</div>
+      <p class="s">디자인 시안 이미지를 입력받아 기존 프로젝트의 폴더 구조와 스타일 컨벤션에 맞는 화면 코드를 생성하고 검수합니다.</p>
       <div class="sup"><span class="sup__l">지원 환경</span><div class="sup__c"><em>Vue</em><em>Nuxt</em><em>React · Next.js</em><em>HTML · jQuery · SCSS</em><em>메일 HTML</em></div></div>
       <ul class="f"><li>한 번에 최대 10장을 순서대로 처리하고, 실패한 항목만 다시 실행</li><li>간격·글자 크기·색상 같은 디자인 규칙을 프로젝트별로 최대 100개 등록해 시안과 일관되게 생성</li><li>기존 프로젝트 보호: 패키지 자동 설치, Git 커밋·푸시, 배포, 자동 되돌리기는 하지 않음</li><li>Node.js 기반이며 Playwright로 실제 브라우저 검사, 데스크톱 앱(Electron) 구성도 포함</li></ul>
       <a class="bp__play" href="#tool-publishing" data-play-tool="tool-publishing">실행 영상 바로 보기 ▶</a>
     </article>
     <article class="bp">
       <div class="bp__top"><span>Frontend Agent</span><span class="badge v">운영 중</span></div>
-      <h3>프론트 개발 자동화 프로그램</h3><div class="role">화면 설명서 → 화면 동작 + 임시 서버</div>
-      <p class="s">화면 설명서를 바탕으로 화면 동작과 임시 서버(Mock API)까지 만들어, 실제 서버가 나오기 전에도 프론트를 완성하고 검증합니다.</p>
+      <h3>프론트엔드 자동화 에이전트</h3><div class="role">화면 명세서 → 상태 로직 + Mock API</div>
+      <p class="s">화면 명세서를 기반으로 상태 관리 로직과 Mock API 서버까지 구성해, 백엔드 배포 전에도 프론트엔드를 완성·검증합니다.</p>
       <div class="sup"><span class="sup__l">지원 환경</span><div class="sup__c"><em>Vue (JavaScript · TypeScript)</em><em>HTML · Ajax</em><em>임시 서버 4가지 상황</em></div></div>
       <ul class="f"><li>Vue(JavaScript·TypeScript)와 HTML/Ajax 프로젝트를 수정 없이 읽기만 해서 분석</li><li>임시 서버는 성공·로딩·빈 값·오류 상황으로 제공하고, 실제 서버가 나오면 주소만 바꿔 연결</li><li>작업 전후 파일을 비교해 계획에 없는 변경을 찾아내고, 정해지지 않은 항목은 추측 없이 '미해결'로 보고</li><li>외부 패키지 없이 Node.js 기본 기능만으로 동작하는 독립 파이프라인</li></ul>
       <a class="bp__play" href="#tool-frontend" data-play-tool="tool-frontend">실행 영상 바로 보기 ▶</a>
@@ -360,8 +364,8 @@
     </article>
     <article class="bp">
       <div class="bp__top"><span>Backend Agent · 차기 설계</span><span class="badge v">설계 중</span></div>
-      <h3>백엔드 자동화 프로그램</h3><div class="role">API 설명서 → Spring Boot 3 서버 구조</div>
-      <p class="s">프론트와 합의한 API 설명서를 기준으로 Spring Boot 서버를 생성하는 파이프라인을 설계 중입니다.</p>
+      <h3>백엔드 자동화 에이전트</h3><div class="role">API 계약서 → Spring Boot 3 서버 아키텍처</div>
+      <p class="s">프론트엔드와 합의한 API 명세서를 기준으로 Spring Boot 서버를 생성하는 파이프라인을 설계 중입니다.</p>
       <div class="sup"><span class="sup__l">설계 구성</span><div class="sup__c"><em>Spring Boot 3</em><em>Java 17</em><em>MyBatis</em><em>Oracle</em><em>Flyway</em></div></div>
       <ul class="f"><li>서버 세션 쿠키 + CSRF 인증, 정수 원화 처리, 파라미터 바인딩 SQL 규칙을 문서화하고 API 해석기·분석기까지 구현</li></ul>
     </article>
@@ -371,8 +375,8 @@
 
 <div class="ai-panel" id="panel-books" role="tabpanel" aria-labelledby="tab-btn-books" data-tab-panel="books" hidden>
 <section class="section" id="ai-works">
-  <div class="eyebrow v">만든 것들</div>
-  <h2 class="h2">출간 전자책과 직접 만든 프로젝트</h2>
+  <div class="eyebrow v">출간 · 프로덕트</div>
+  <h2 class="h2">출간 서적 및 직접 구축한 프로젝트</h2>
   <div class="sub-h" id="ai-books">출간 전자책 5종 · 알라딘 · 교보문고 · 유페이퍼</div>
   <div class="books-grid">
     <article class="bcard">
@@ -476,13 +480,13 @@
   </div>
 
   <div class="sub-h" style="margin-top:40px">서비스형 프로젝트</div>
-  <ul class="works3"><li><b>쿡몬</b><span class="tag">Nuxt 4 · Vue 3</span><p>어르신의 손맛 수업을 1:1 화상으로 예약하는 앱. 25개 화면에서 예약, 결제(모의), 환불, 후기, 선생님 심사, 정산까지 연결하고 임시 서버와 실제 서버 모드를 전환</p></li><li><b>쿡몬 API 서버</b><span class="tag">Node.js</span><p>외부 패키지 없이 만든 임시 백엔드. 회원·수업·예약·결제(모의)·환불·알림, 로그인 토큰, 운영자 권한을 처리</p></li><li><b>Project Ember</b><span class="tag">Vue 3 · Vite</span><p>웹 RPG 게임</p></li><li><b>Keepsake</b><span class="tag">Capacitor · IndexedDB</span><p>서버 없이 소중한 사진만 모아 두는 오프라인 안드로이드 앱 (내보내기 백업 지원)</p></li><li><b>해영독스</b><span class="tag">Node.js</span><p>HWP(3.x·5.x)·HWPX·PDF·XLSX·CSV를 PC 안에서 읽고 검색하는 문서 보기 프로그램</p></li><li><b>블로그 스튜디오 · 점심 룰렛</b><span class="tag">HTML · jQuery · SCSS</span><p>사진으로 블로그 글을 만드는 도구와, 카카오톡 공유를 붙인 점심 메뉴 룰렛</p></li></ul><div class="sub-h">제작 도구</div>
-  <ul class="works3"><li><b>프롬프트 작업함</b><span class="tag">Node.js</span><p>프로젝트별 AI 지시문을 대기열로 관리하고 예약한 시각에 Codex·Claude Code·Antigravity로 자동 실행. 실행 전 사전 점검, 실패 시 재시도</p></li><li><b>Figma 프레임 내보내기</b><span class="tag">TypeScript · Figma 플러그인</span><p>선택한 Figma 프레임을 PNG, HTML, CSS, SVG 파일로 내보내는 플러그인</p></li><li><b>태수 AI 전략본부</b><span class="tag">Node.js</span><p>대상 프로젝트를 골라 AI 작업을 시작하고 진행 상황·변경 파일·빌드 결과를 확인하는 화면</p></li><li><b>시작 템플릿 7종</b><span class="tag">Nuxt · Vue · Next · jQuery</span><p>HTML+jQuery+SCSS, Nuxt(JS·TS), Vue+Vite, Next 시작 템플릿으로 새 프로젝트 준비 시간을 단축</p></li><li><b>이력서·포트폴리오 생성기</b><span class="tag">Node.js</span><p>한 곳의 데이터에서 이력서와 포트폴리오 페이지를 만들고 PDF·DOC·HWP로 내보내는 도구 (지금 보시는 페이지)</p></li></ul>
+  <ul class="works3"><li><b>쿡몬</b><span class="tag">Nuxt 4 · Vue 3</span><p>어르신의 손맛 수업을 1:1 화상으로 예약하는 앱. 25개 화면에서 예약, 결제(모의), 환불, 후기, 선생님 심사, 정산까지 연결하고 임시 서버와 실제 서버 모드를 전환</p></li><li><b>쿡몬 API 서버</b><span class="tag">Node.js</span><p>외부 패키지 없이 만든 임시 백엔드. 회원·수업·예약·결제(모의)·환불·알림, 로그인 토큰, 운영자 권한을 처리</p></li><li><b>Project Ember</b><span class="tag">Vue 3 · Vite</span><p>웹 RPG 게임</p></li><li><b>Keepsake</b><span class="tag">Capacitor · IndexedDB</span><p>서버 없이 소중한 사진만 모아 두는 오프라인 안드로이드 앱 (내보내기 백업 지원)</p></li><li><b>해영독스</b><span class="tag">Node.js</span><p>HWP(3.x·5.x)·HWPX·PDF·XLSX·CSV를 PC 안에서 읽고 검색하는 문서 보기 프로그램</p></li><li><b>블로그 스튜디오 · 점심 룰렛</b><span class="tag">HTML · jQuery · SCSS</span><p>이미지 기반 블로그 콘텐츠 에디터와 카카오톡 공유를 연동한 점심 메뉴 룰렛 웹앱</p></li></ul><div class="sub-h">개발 생산성 유틸리티 · 플러그인</div>
+  <ul class="works3"><li><b>프롬프트 작업함</b><span class="tag">Node.js</span><p>프로젝트별 AI 지시문을 대기열로 관리하고 예약한 시각에 Codex·Claude Code·Antigravity로 자동 실행. 실행 전 사전 점검, 실패 시 재시도</p></li><li><b>Figma 프레임 내보내기</b><span class="tag">TypeScript · Figma 플러그인</span><p>선택한 Figma 프레임을 PNG, HTML, CSS, SVG 파일로 추출하는 디자인-코드 브리지 플러그인</p></li><li><b>태수 AI 전략본부</b><span class="tag">Node.js</span><p>대상 프로젝트를 골라 AI 작업을 시작하고 진행 상황·변경 파일·빌드 결과를 관제하는 통합 콘솔</p></li><li><b>시작 템플릿 7종</b><span class="tag">Nuxt · Vue · Next · jQuery</span><p>HTML+jQuery+SCSS, Nuxt(JS·TS), Vue+Vite, Next 보일러플레이트로 신규 프로젝트 초기 셋업 시간 단축</p></li><li><b>포트폴리오 빌드 파이프라인</b><span class="tag">Node.js</span><p>단일 데이터 소스에서 웹 포트폴리오와 PDF·DOC·HWP 문서를 생성하는 빌드 시스템 (현재 열람 중인 페이지)</p></li></ul>
 </section>
 </div>
 
 <section class="cta-band">
-  <div><h2>업무 자동화 프로그램이 필요하다면</h2><p>설계부터 구현, 검증 자동화까지 직접 만들어 운영해 본 경험이 있습니다.</p></div>
+  <div><h2>프론트엔드 · AI 자동화 도입을 검토 중이라면</h2><p>Vue 3 프로덕트 설계부터 검증 기반 AI 에이전트 파이프라인 구축까지 직접 설계하고 운영합니다.</p></div>
   <div class="row">
     <a class="btn c" href="frontend.html">프론트엔드 보기 →</a>
     <a class="btn v" href="ai.html">AI 자동화 보기 →</a>
@@ -491,9 +495,10 @@
     <button class="btn ghost" type="button" data-copy-email="dlxotniocu@naver.com">dlxotniocu@naver.com 복사</button>
   </div>
 </section>
+</div>
 <dialog class="tool-player" id="tool-player" aria-labelledby="tool-player-title">
   <div class="tool-player__head">
-    <h2 id="tool-player-title">AI 도구 실행 영상</h2>
+    <h2 id="tool-player-title">AI 에이전트 실행 영상</h2>
     <form method="dialog"><button class="btn ghost" type="submit" autofocus>닫기</button></form>
   </div>
   <div class="tool-player__media"></div>
@@ -526,7 +531,7 @@
       }
     });
     if (options.scroll && tabAnchor) {
-      const stickyOffset = window.innerWidth > 960 ? 72 : 108;
+      const stickyOffset = window.innerWidth > 960 ? 64 : 108;
       const top = tabAnchor.getBoundingClientRect().top + window.scrollY - stickyOffset;
       if (window.scrollY > top) window.scrollTo({ top, behavior: "auto" });
     }

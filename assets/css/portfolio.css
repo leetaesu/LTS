@@ -31,7 +31,7 @@ img{max-width:100%;display:block}
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav__in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
 .brand{display:flex;flex-direction:column;line-height:1.2}
 .brand b{font:800 15px var(--sans);letter-spacing:.04em}
@@ -470,8 +470,8 @@ body{transition:background .2s,color .2s}
 .io i{font-size:12.5px}
 .stage .no{font-size:12.5px}
 
-/* AI 자동화 (ai.html) · 섹션 탭 · 8개 에이전트 쇼케이스 · 실사용 화면 · 전자책 */
-.ai-tabs-wrap{position:sticky;top:72px;z-index:40;margin-top:28px;padding:8px;border:1px solid var(--line2);border-radius:12px;background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(14px);box-shadow:0 8px 24px color-mix(in srgb,var(--bg) 55%,transparent)}
+/* AI 자동화 (ai.html) · 풀폭 밀착 섹션 탭 · 8개 에이전트 쇼케이스 · 실사용 화면 · 전자책 */
+.ai-tabs-wrap{position:sticky;top:64px;z-index:45;margin-top:28px;padding:10px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:blur(14px)}
 .ai-tabs{display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
 .ai-tabs::-webkit-scrollbar{display:none}
 .ai-tab{display:inline-flex;align-items:center;gap:7px;flex:none;padding:9px 14px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--sub);font:600 13.5px/1 var(--sans);cursor:pointer;white-space:nowrap;transition:.15s}
@@ -479,14 +479,14 @@ body{transition:background .2s,color .2s}
 .ai-tab[aria-selected="true"]{background:var(--violet);border-color:var(--violet);color:var(--on-violet);box-shadow:0 4px 14px color-mix(in srgb,var(--violet) 26%,transparent)}
 .ai-tab__cnt{padding:2px 7px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);font:700 11.5px var(--sans);color:var(--mute)}
 .ai-tab[aria-selected="true"] .ai-tab__cnt{background:color-mix(in srgb,var(--on-violet) 18%,transparent);color:var(--on-violet)}
-.ai-panel{padding-top:36px}
+.ai-panel{padding-top:32px}
 .ai-panel .section:first-child{padding-top:0}
 .ai-panel[hidden]{display:none}
 .ai-panel.is-entering{animation:aiPanelIn .2s ease}
 @keyframes aiPanelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.ai-tools{padding-top:36px;scroll-margin-top:138px}
+.ai-tools{padding-top:32px;scroll-margin-top:128px}
 .tool-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
-.tool-card{overflow:hidden;scroll-margin-top:144px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.tool-card{overflow:hidden;scroll-margin-top:136px;transition:border-color .2s,transform .2s,box-shadow .2s}
 .tool-card:hover,.tool-card:focus-within,.tool-card:target{border-color:var(--violet);box-shadow:0 0 0 1px color-mix(in srgb,var(--violet) 45%,transparent)}
 .tool-card:target{box-shadow:0 0 0 3px color-mix(in srgb,var(--violet) 32%,transparent)}
 .tool-card:focus-within{outline:2px solid var(--violet);outline-offset:3px}
@@ -560,9 +560,9 @@ body:has(.tool-player[open]),body:has(.contact-dialog[open]){overflow:hidden}
 .bcard__btn.upaper{border-color:color-mix(in srgb,var(--violet) 40%,var(--line2))}
 .bcard__btn.upaper:hover{background:var(--violet);color:var(--on-violet);border-color:var(--violet)}
 @media (max-width:960px){
-  .ai-tabs-wrap{position:static;margin:22px 0 0;padding:8px;background:var(--surface);backdrop-filter:none}
+  .ai-tabs-wrap{position:static;margin:20px 0 0;padding:10px 0;background:transparent;backdrop-filter:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .ai-tabs{flex-wrap:wrap;overflow-x:visible}
-  .ai-tab{padding:8px 11px;font-size:12.5px}
+  .ai-tab{padding:8px 11px;font-size:12.5px;border-color:var(--line)}
   .ai-panel{padding-top:24px}
   .ai-tools{scroll-margin-top:116px}
   .tool-grid,.shots--4{grid-template-columns:repeat(2,minmax(0,1fr))}
