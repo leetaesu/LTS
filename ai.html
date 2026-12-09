@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 업무 자동화 · 이태수 포트폴리오</title>
-<meta name="description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 쇼츠 제작에 활용하는 AI 도구 데모와 출간 전자책.">
+<meta name="description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 영상 제작까지 직접 개발한 AI 자동화 도구 8종과 출간 전자책.">
 <meta name="theme-color" content="#0d0e13">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI 업무 자동화 · 이태수 포트폴리오">
-<meta property="og:description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 쇼츠 제작에 활용하는 AI 도구 데모와 출간 전자책.">
+<meta property="og:description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 영상 제작까지 직접 개발한 AI 자동화 도구 8종과 출간 전자책.">
 <link rel="icon" href="assets/images/ico_ts.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
@@ -29,121 +29,202 @@
 
 <section class="phero ai">
   <div class="eyebrow v">프론트엔드 · AI 업무 자동화</div>
-  <h1>화면 구현부터 영상 제작까지, 직접 만든 AI 도구</h1>
-  <p class="sub">프론트엔드 실무에서 반복하던 화면 구현과 검수 과정을 도구로 만들었습니다. 모션을 제작하고, 대본에서 쇼츠를 완성하는 작업도 자동화했습니다.</p>
-  <div class="ai-hero__links">
-    <a class="btn v" href="#ai-demos">데모 영상 보기 ↓</a>
-    <a class="btn ghost" href="#ai-books">전자책 5종 ↓</a>
-  </div>
-  <div class="tags"><span class="tag">작업 자동화 프로그램 설계·개발</span><span class="tag">AI에게 일을 맡기는 지시문(프롬프트) 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">빌드·화면·접근성 자동 검사</span><span class="tag">내 PC에서 실행</span></div>
-  <ul class="metrics"><li class="metric"><b>8개</b><span>직접 만든 AI 도구 데모</span></li><li class="metric"><b>1,977개</b><span>모션 샘플 · 코드 8종으로 내보내기</span></li><li class="metric"><b>5가지</b><span>퍼블리싱 지원 환경 · Vue · React · HTML 외</span></li><li class="metric"><b>16개</b><span>모션 분류 (3D·스크롤·호버·텍스트 등)</span></li></ul>
+  <h1>화면 구현부터 검수·영상까지, 직접 만든 AI 도구 8종</h1>
+  <p class="sub">프론트엔드 실무에서 반복하던 화면 구현, 픽셀·접근성·다국어 검수, 모션과 영상 제작 과정을 직접 사용할 수 있는 로컬 자동화 도구로 구축했습니다.</p>
+  <div class="tags"><span class="tag">작업 자동화 프로그램 설계·개발</span><span class="tag">AI에게 일을 맡기는 지시문(프롬프트) 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">빌드·픽셀·접근성·다국어 자동 검사</span><span class="tag">내 PC에서 실행</span></div>
+  <ul class="metrics">
+    <li class="metric"><b>8개</b><span>자체 제작 AI 자동화 도구</span></li>
+    <li class="metric"><b>1,725종</b><span>모션 샘플 · 11종 코드 내보내기</span></li>
+    <li class="metric"><b>3중 검수</b><span>시안 픽셀 · 접근성(WCAG) · 7개 로케일 UI</span></li>
+    <li class="metric"><b>14개 실</b><span>AI 스튜디오 협업 · 9:16 실시간 제작</span></li>
+  </ul>
 </section>
 
-<section class="section ai-demos" id="ai-demos" aria-labelledby="demo-heading">
-  <h2 class="h2" id="demo-heading">AI 도구 데모</h2>
-  <p class="lead">도구를 선택하면 이 페이지에서 시연 영상을 볼 수 있습니다.</p>
-  <div class="demo-grid">
-    <article class="card demo-card" id="demo-publishing">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=YQfOrfSwdbw" target="_blank" rel="noopener" aria-label="Publishing Agent 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/publishing.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+<div id="ai-tab-anchor" aria-hidden="true"></div>
+<div class="ai-tabs-wrap" id="ai-tabs-wrap">
+  <div class="ai-tabs" id="ai-tabs" role="tablist" aria-label="AI 자동화 섹션 탭">
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-videos" data-tab-target="videos" aria-selected="true" aria-controls="panel-videos">실행 영상 · 화면 <span class="ai-tab__cnt">8</span></button>
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-usage" data-tab-target="usage" aria-selected="false" aria-controls="panel-usage">사용 방법 <span class="ai-tab__cnt">5</span></button>
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-flow" data-tab-target="flow" aria-selected="false" aria-controls="panel-flow">일하는 흐름 · 원칙</button>
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-details" data-tab-target="details" aria-selected="false" aria-controls="panel-details">프로그램 상세 <span class="ai-tab__cnt">8+1</span></button>
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-books" data-tab-target="books" aria-selected="false" aria-controls="panel-books">전자책 · 제작물 <span class="ai-tab__cnt">5</span></button>
+    <button class="ai-tab" type="button" role="tab" id="tab-btn-all" data-tab-target="all" aria-selected="false">전체 보기</button>
+  </div>
+</div>
+
+<div class="ai-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-btn-videos" data-tab-panel="videos">
+<section class="section ai-tools" id="ai-tools" aria-labelledby="tool-heading">
+  <div class="head" style="margin-bottom:8px">
+    <div>
+      <h2 class="h2" id="tool-heading">AI 도구 실행 영상</h2>
+      <p class="lead">도구를 선택하면 실제 대시보드 구동 화면과 작업 흐름을 영상으로 확인할 수 있습니다.</p>
+    </div>
+    <div class="chips" data-filter-group="#tool-grid">
+      <button class="chip on v" data-f="all" type="button">전체 8</button>
+      <button class="chip" data-f="build" type="button">화면 구현 2</button>
+      <button class="chip" data-f="motion" type="button">모션·영상 3</button>
+      <button class="chip" data-f="qa" type="button">품질 검수 3</button>
+    </div>
+  </div>
+  <div class="tool-grid" id="tool-grid">
+    <article class="card tool-card" id="tool-publishing" data-t="build">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=YQfOrfSwdbw" target="_blank" rel="noopener" aria-label="Publishing Agent 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/publishing.webp" alt="Publishing Agent 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">화면 구현</span><span>운영 중</span></div>
           <h3>Publishing Agent</h3>
           <p>디자인 시안을 화면 코드로 만들고 검수합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-frontend">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=vYifwUMWgkk" target="_blank" rel="noopener" aria-label="Frontend Agent 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/frontend.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-frontend" data-t="build">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=vYifwUMWgkk" target="_blank" rel="noopener" aria-label="Frontend Agent 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/frontend.webp" alt="Frontend Agent 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">화면 구현</span><span>운영 중</span></div>
           <h3>Frontend Agent</h3>
           <p>화면 명세로 동작을 구현하고 Mock API로 검증합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-motion">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=8na7XnlHccc" target="_blank" rel="noopener" aria-label="Motion Agent 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/motion.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-motion" data-t="motion">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=8na7XnlHccc" target="_blank" rel="noopener" aria-label="Motion Agent 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/motion.webp" alt="Motion Agent 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">모션·영상</span><span>운영 중</span></div>
           <h3>Motion Agent</h3>
-          <p>웹 모션을 비교하고 프로젝트에 맞는 코드로 내보냅니다.</p>
+          <p>1,725종 웹 모션을 비교하고 11개 프레임워크 코드로 내보냅니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-lottie">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=HJR01Z_gpo4" target="_blank" rel="noopener" aria-label="AI Lottie Studio 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/lottie.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-lottie" data-t="motion">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=HJR01Z_gpo4" target="_blank" rel="noopener" aria-label="AI Lottie Studio 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/lottie.webp" alt="AI Lottie Studio 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">모션·영상</span><span>운영 중</span></div>
           <h3>AI Lottie Studio</h3>
           <p>Lottie를 만들고 Web·iOS·Android 호환성을 확인합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-accessibility">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=yE9Yxh267SA" target="_blank" rel="noopener" aria-label="접근성 에이전트 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/accessibility.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-accessibility" data-t="qa">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=yE9Yxh267SA" target="_blank" rel="noopener" aria-label="접근성 에이전트 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/accessibility.webp" alt="접근성 에이전트 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">품질 검수</span><span>운영 중</span></div>
           <h3>접근성 에이전트</h3>
           <p>접근성 문제의 화면 위치와 권장 수정 코드를 확인합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-pixel-check">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=sdXnX30YYUg" target="_blank" rel="noopener" aria-label="PixelCheck 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/pixel-check.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-pixel-check" data-t="qa">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=sdXnX30YYUg" target="_blank" rel="noopener" aria-label="PixelCheck 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/pixel-check.webp" alt="PixelCheck 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">품질 검수</span><span>운영 중</span></div>
           <h3>PixelCheck</h3>
           <p>디자인 시안과 구현 화면의 차이를 픽셀 단위로 봅니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-locale-lens">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=QfB1veuUBao" target="_blank" rel="noopener" aria-label="LocaleLens 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/locale-lens.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-locale-lens" data-t="qa">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=QfB1veuUBao" target="_blank" rel="noopener" aria-label="LocaleLens 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/locale-lens.webp" alt="LocaleLens 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">품질 검수</span><span>운영 중</span></div>
           <h3>LocaleLens</h3>
-          <p>번역 키 누락과 다국어 화면의 레이아웃을 검사합니다.</p>
+          <p>번역 키 누락과 7개 로케일 화면의 레이아웃을 검사합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
-    <article class="card demo-card" id="demo-studio">
-      <a class="demo-card__link" href="https://www.youtube.com/watch?v=Vpxb1vqiUl0" target="_blank" rel="noopener" aria-label="AI 스튜디오 데모 재생">
-        <div class="demo-card__media">
-          <img src="./assets/images/portfolio/ai-demos/studio.webp" alt="" width="768" height="432" loading="lazy">
-          <span class="demo-card__play" aria-hidden="true">재생</span>
+    <article class="card tool-card" id="tool-studio" data-t="motion">
+      <a class="tool-card__link" href="https://www.youtube.com/watch?v=Vpxb1vqiUl0" target="_blank" rel="noopener" aria-label="AI 스튜디오 실행 영상 재생">
+        <div class="tool-card__media">
+          <img src="./assets/images/portfolio/ai-demos/studio.webp" alt="AI 스튜디오 실행 화면" width="768" height="432" loading="lazy">
         </div>
-        <div class="demo-card__body">
+        <div class="tool-card__body">
+          <div class="tool-card__meta"><span class="tool-card__role">모션·영상</span><span>운영 중</span></div>
           <h3>AI 스튜디오</h3>
-          <p>대본부터 장면 구성, 9:16 미리보기, 쇼츠 출력까지 진행합니다.</p>
+          <p>대본부터 14개 전문실 협업, 9:16 미리보기, 쇼츠 출력까지 진행합니다.</p>
+          <span class="tool-card__foot">실행 영상 보기</span>
         </div>
       </a>
     </article>
   </div>
 </section>
 
-<section class="section">
-  <div class="eyebrow v">01 · 사용 방법</div>
+<section class="section" id="ai-screens">
+  <div class="eyebrow v">실제 화면</div>
+  <h2 class="h2" style="margin-bottom:24px">실제로 쓰는 화면 8종</h2>
+  <div class="shots shots--4">
+    <figure class="shot" data-lb="assets/images/portfolio/ai/publishing.png" href="assets/images/portfolio/ai/publishing.png" tabindex="0" role="button" aria-label="Publishing Agent 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>Publishing Agent</span></div>
+      <img src="assets/images/portfolio/ai/publishing.png" alt="Publishing Agent 화면" loading="lazy">
+      <figcaption>시안 등록부터 빌드·검수까지 5단계</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/frontend.png" href="assets/images/portfolio/ai/frontend.png" tabindex="0" role="button" aria-label="Frontend Agent 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>Frontend Agent</span></div>
+      <img src="assets/images/portfolio/ai/frontend.png" alt="Frontend Agent 화면" loading="lazy">
+      <figcaption>구현 계획 승인 뒤 코드 생성·Mock 검증</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/motion-home.png" href="assets/images/portfolio/ai/motion-home.png" tabindex="0" role="button" aria-label="Motion Agent 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>Motion Agent</span></div>
+      <img src="assets/images/portfolio/ai/motion-home.png" alt="Motion Agent 화면" loading="lazy">
+      <figcaption>1,725종 모션 탐색 및 11종 코드 변환</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/lottie.webp" href="assets/images/portfolio/ai/lottie.webp" tabindex="0" role="button" aria-label="AI Lottie Studio 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>AI Lottie Studio</span></div>
+      <img src="assets/images/portfolio/ai/lottie.webp" alt="AI Lottie Studio 화면" loading="lazy">
+      <figcaption>66종 프리셋·속성 편집·크로스플랫폼 QA</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/accessibility.webp" href="assets/images/portfolio/ai/accessibility.webp" tabindex="0" role="button" aria-label="접근성 에이전트 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>접근성 에이전트</span></div>
+      <img src="assets/images/portfolio/ai/accessibility.webp" alt="접근성 에이전트 시각적 프리뷰 화면" loading="lazy">
+      <figcaption>실제 캡처 위 결함 좌표와 수정 코드 대조</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/pixel-check.webp" href="assets/images/portfolio/ai/pixel-check.webp" tabindex="0" role="button" aria-label="PixelCheck 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>PixelCheck</span></div>
+      <img src="assets/images/portfolio/ai/pixel-check.webp" alt="PixelCheck 시안·구현 비교 화면" loading="lazy">
+      <figcaption>시안 PNG 대비 일치율과 px 차이 분석</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/locale-lens.webp" href="assets/images/portfolio/ai/locale-lens.webp" tabindex="0" role="button" aria-label="LocaleLens 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>LocaleLens</span></div>
+      <img src="assets/images/portfolio/ai/locale-lens.webp" alt="LocaleLens 다국어 비교 화면" loading="lazy">
+      <figcaption>7개 로케일 동시 비교 및 RTL 결함 추적</figcaption>
+    </figure>
+    <figure class="shot" data-lb="assets/images/portfolio/ai/studio.webp" href="assets/images/portfolio/ai/studio.webp" tabindex="0" role="button" aria-label="AI 스튜디오 화면 크게 보기">
+      <div class="shot__bar"><i></i><i></i><i></i><span>AI 스튜디오</span></div>
+      <img src="assets/images/portfolio/ai/studio.webp" alt="AI 스튜디오 14개 전문실 화면" loading="lazy">
+      <figcaption>14개 전문실 협업·9:16 실시간 쇼츠 제작</figcaption>
+    </figure>
+  </div>
+</section>
+</div>
+
+<div class="ai-panel" id="panel-usage" role="tabpanel" aria-labelledby="tab-btn-usage" data-tab-panel="usage" hidden>
+<section class="section" id="ai-usage">
+  <div class="eyebrow v">사용 방법</div>
   <h2 class="h2">이렇게 사용합니다</h2>
   <p class="lead">프로그램마다 넣고 → 확인하고 → 만들고 → 받는 네 단계로 쓰도록 만들었습니다. 사람이 승인하기 전에는 아무것도 바꾸지 않고, 끝나면 검사 결과를 먼저 보여 줍니다.</p>
   <div class="usage">
@@ -153,59 +234,65 @@
       <footer class="use__result"><span>결과</span>시안 한 장이 Vue · React · HTML 화면 코드로, 검사까지 끝나서</footer>
     </article>
     <article class="use">
-      <header class="use__head"><div><span class="use__name">Frontend Agent</span><h3>화면 설명서로 화면 동작과 임시 서버까지</h3></div><span class="badge v">구축 중</span></header>
-      <ol class="use__steps"><li><span class="use__tag">1 · 넣기</span><b>화면 설명서 등록</b><p>만들 화면의 설명서를 등록합니다. 기존 프로젝트는 읽기만 합니다.</p></li><li><span class="use__tag">2 · 승인</span><b>구현 계획 확인</b><p>어떤 파일을 만들고 고칠지 계획을 보여 줍니다. 사람이 승인해야 다음으로 넘어갑니다.</p></li><li><span class="use__tag">3 · 만들기</span><b>화면과 임시 서버 생성</b><p>화면 동작과 임시 서버를 만듭니다. 성공·빈 값·오류·지연 4가지 상황을 모두 제공합니다.</p></li><li><span class="use__tag">4 · 받기</span><b>인수 리포트 확인</b><p>계획에 없던 변경이 없는지 비교하고, 정해지지 않은 항목은 추측 없이 미해결로 표시합니다.</p></li></ol>
+      <header class="use__head"><div><span class="use__name">Frontend Agent</span><h3>화면 설명서로 화면 동작과 임시 서버까지</h3></div><span class="badge v">운영 중</span></header>
+      <ol class="use__steps"><li><span class="use__tag">1 · 넣기</span><b>화면 설명서 등록</b><p>만들 화면의 설명서를 등록합니다. 기존 프로젝트는 읽기만 합니다.</p></li><li><span class="use__tag">2 · 승인</span><b>구현 계획 확인</b><p>어떤 파일을 만들고 고칠지 계획을 보여 줍니다. 사람이 승인해야 다음으로 넘어갑니다.</p></li><li><span class="use__tag">3 · 만들기</span><b>화면과 임시 서버 생성</b><p>화면 동작과 임시 서버를 만듭니다. 성공·로딩·빈 값·오류 상황을 모두 제공합니다.</p></li><li><span class="use__tag">4 · 받기</span><b>인수 리포트 확인</b><p>계획에 없던 변경이 없는지 비교하고, 정해지지 않은 항목은 추측 없이 미해결로 표시합니다.</p></li></ol>
       <footer class="use__result"><span>결과</span>실제 서버가 나오기 전에도 끝까지 동작하는 프론트</footer>
     </article>
     <article class="use">
-      <header class="use__head"><div><span class="use__name">Motion Agent</span><h3>모션을 골라 보고, 조절하고, 코드로 받습니다</h3></div><span class="badge v">운영 중</span></header>
-      <ol class="use__steps"><li><span class="use__tag">1 · 고르기</span><b>모션 둘러보기</b><p>1,977개 모션을 분류와 기술별로 둘러봅니다.</p></li><li><span class="use__tag">2 · 보기</span><b>실시간 미리보기</b><p>선택한 모션이 바로 움직이는 모습을 화면에서 확인합니다.</p></li><li><span class="use__tag">3 · 조절</span><b>옵션 조절</b><p>속도·크기·색 등 옵션을 바꿔 가며 원하는 느낌으로 맞춥니다.</p></li><li><span class="use__tag">4 · 받기</span><b>코드 내보내기</b><p>HTML · Vue · React · Next · Svelte · Tailwind · CSS · GSAP, 8가지 코드로 내려받습니다.</p></li></ol>
-      <footer class="use__result"><span>결과</span>마음에 드는 모션을 내 프로젝트 코드 그대로</footer>
+      <header class="use__head"><div><span class="use__name">Motion Agent · AI Lottie Studio</span><h3>모션과 벡터 애니메이션을 고르고 다듬어 코드로 받습니다</h3></div><span class="badge v">운영 중</span></header>
+      <ol class="use__steps"><li><span class="use__tag">1 · 고르기</span><b>1,725종 모션 · 66종 프리셋</b><p>분류와 기술별로 웹 모션을 찾거나 프롬프트·프리셋으로 Lottie 씬을 만듭니다.</p></li><li><span class="use__tag">2 · 보기</span><b>실시간 미리보기</b><p>Duration·Easing·강도를 조절하거나 3종 모바일/웹 플랫폼에서 바로 확인합니다.</p></li><li><span class="use__tag">3 · 검수</span><b>Web · iOS · AOS 호환 QA</b><p>프레임 정합성과 6차원 품질 루브릭으로 모바일/웹 호환성을 점검합니다.</p></li><li><span class="use__tag">4 · 받기</span><b>프레임워크 코드 내보내기</b><p>HTML·Vue·React·Next·Svelte·Tailwind·GSAP 등 11종 코드와 dotLottie로 내보냅니다.</p></li></ol>
+      <footer class="use__result"><span>결과</span>웹 모션부터 벡터 Lottie까지 내 프로젝트 코드 그대로</footer>
+    </article>
+    <article class="use">
+      <header class="use__head"><div><span class="use__name">접근성 · PixelCheck · LocaleLens</span><h3>원본 코드는 손대지 않고, 실제 화면에서 3중 품질 검수</h3></div><span class="badge v">운영 중</span></header>
+      <ol class="use__steps"><li><span class="use__tag">1 · 연결</span><b>폴더·URL·PNG 읽기 전용 연결</b><p>기준 시안 이미지와 작업 화면 폴더·로컬 URL을 안전하게 연결합니다.</p></li><li><span class="use__tag">2 · 진단</span><b>픽셀·접근성·다국어 실행</b><p>WCAG 2.1 AA 규칙, 픽셀 일치율, 7개 로케일(RTL 포함) 레이아웃을 검사합니다.</p></li><li><span class="use__tag">3 · 대조</span><b>실제 화면 좌표·원인 확인</b><p>캡처 화면 위 결함 좌표와 px 차이, 번역 키 누락 원인과 수정 코드를 함께 봅니다.</p></li><li><span class="use__tag">4 · 보고</span><b>미검증 분리 리포트</b><p>실제 수행한 검사만 통과로 기록하고, 미실행·오류 항목은 투명하게 분리 보고합니다.</p></li></ol>
+      <footer class="use__result"><span>결과</span>눈대중 없이 근거 좌표와 수치로 끝나는 퍼블리싱 품질 검수</footer>
+    </article>
+    <article class="use">
+      <header class="use__head"><div><span class="use__name">AI 스튜디오 · 우리들의 고양이 사무실</span><h3>대본 한 줄과 포맷만 고르면 14개 전문실이 영상을 완성합니다</h3></div><span class="badge v">운영 중</span></header>
+      <ol class="use__steps"><li><span class="use__tag">1 · 기획</span><b>포맷 덱 · 대본 입력</b><p>뉴스·카툰·동화·팩트 브리핑 4종 포맷에 맞춰 3~60초 대본과 씬을 구성합니다.</p></li><li><span class="use__tag">2 · 분업</span><b>14개 전문실 파이프라인</b><p>01 대본실 → 02 장면실 → 03 편집·사운드실 → 04 검수실 역할로 작업을 나눕니다.</p></li><li><span class="use__tag">3 · 미리보기</span><b>9:16 실시간 캔버스 확인</b><p>장면 컷·자막 큐·모션 FX·자산 싱크를 세로 9:16 플레이어로 바로 미리 봅니다.</p></li><li><span class="use__tag">4 · 승인</span><b>MP4 재생 검증 후 릴리스</b><p>33개 파이프라인 상태를 확인하고 실제 MP4 재생 검수와 3항목 체크 후 승인합니다.</p></li></ol>
+      <footer class="use__result"><span>결과</span>기획부터 9:16 프리뷰, 검수 승인된 MP4 완성본까지 한 작업실에서</footer>
     </article></div>
 </section>
+</div>
 
-<section class="section ai-page">
-  <div class="eyebrow v">02 · 작업 흐름</div>
-  <h2 class="h2">자동화 프로그램이 일하는 순서</h2>
-  <p class="lead">시안이나 설명서를 넣으면, 단계마다 전담 프로그램이 처리하고 검사 결과를 보고합니다.</p>
+<div class="ai-panel" id="panel-flow" role="tabpanel" aria-labelledby="tab-btn-flow" data-tab-panel="flow" hidden>
+<section class="section ai-page" id="ai-flow">
+  <div class="eyebrow v">작업 흐름</div>
+  <h2 class="h2">8개 도구가 이어지는 작업 흐름</h2>
+  <p class="lead">화면 구현부터 모션·자산, 3중 품질 검수, 소개 영상 제작까지 단계마다 전담 도구가 결과를 검증하고 다음 단계로 넘깁니다.</p>
   <div class="loop" style="margin-top:24px">
-    
-    <div class="stage"><span class="no">01</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></span><strong>퍼블리싱</strong><span class="ag">Publishing Agent</span><span class="kr">퍼블리싱 자동화 프로그램</span>
-      <span class="io"><i>입력</i>디자인 시안 이미지</span><span class="io"><i>결과</i>Vue · Nuxt · Next · HTML 화면</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
-    <div class="stage"><span class="no">02</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg></span><strong>모션</strong><span class="ag">Motion Agent</span><span class="kr">모션 자동화 프로그램</span>
-      <span class="io"><i>입력</i>원하는 모션 선택·조절</span><span class="io"><i>결과</i>HTML · Vue · React · GSAP 코드</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
-    <div class="stage"><span class="no">03</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01M7 14h6M7 17h9"/></svg></span><strong>프론트</strong><span class="ag">Frontend Agent</span><span class="kr">프론트 개발 자동화 프로그램</span>
-      <span class="io"><i>입력</i>화면 설명서</span><span class="io"><i>결과</i>화면 동작 + 임시 서버(Mock API)</span><span class="badge v">구축 중</span></div><span class="loop__arrow">→</span>
-    <div class="stage"><span class="no">04</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01M12 7h5M12 17h5"/></svg></span><strong>백엔드</strong><span class="ag">Backend Agent</span><span class="kr">백엔드 자동화 프로그램</span>
-      <span class="io"><i>입력</i>API 설명서</span><span class="io"><i>결과</i>Spring Boot 서버 (설계 중)</span><span class="badge v">설계 중</span></div>
+    <div class="stage"><span class="no">01</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></span><strong>화면 구현</strong><span class="ag">Publishing · Frontend</span><span class="kr">퍼블리싱 · 프론트 자동화</span>
+      <span class="io"><i>입력</i>디자인 시안 · 화면 명세서</span><span class="io"><i>결과</i>Vue · React · HTML + Mock API</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
+    <div class="stage"><span class="no">02</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg></span><strong>모션 · 벡터</strong><span class="ag">Motion · AI Lottie Studio</span><span class="kr">인터랙션 · 벡터 모션</span>
+      <span class="io"><i>입력</i>1,725종 모션 · 66종 프리셋</span><span class="io"><i>결과</i>11종 프레임워크 · dotLottie</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
+    <div class="stage"><span class="no">03</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span><strong>품질 검수</strong><span class="ag">접근성 · PixelCheck · LocaleLens</span><span class="kr">접근성 · 시안 · 다국어 검수</span>
+      <span class="io"><i>입력</i>기준 시안 · 로컬 프로젝트</span><span class="io"><i>결과</i>WCAG · px 차이 · 7개 로케일</span><span class="badge v">운영 중</span></div><span class="loop__arrow">→</span>
+    <div class="stage"><span class="no">04</span><span class="ico"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="m17 10 4-2.5v9L17 14"/></svg></span><strong>영상 제작</strong><span class="ag">AI 스튜디오</span><span class="kr">14개 전문실 협업 영상실</span>
+      <span class="io"><i>입력</i>대본 · 포맷 · 자산</span><span class="io"><i>결과</i>9:16 실시간 프리뷰 · MP4 렌더</span><span class="badge v">운영 중</span></div>
   </div>
-  <ol class="steps"><li><span class="n">1</span><div><b>입력</b><span class="d">시안·설명서 등록</span></div></li><li><span class="n">2</span><div><b>분석</b><span class="d">기존 프로젝트 구조·규칙 읽기 (수정 없음)</span></div></li><li><span class="n">3</span><div><b>생성</b><span class="d">승인된 범위만 작성</span></div></li><li><span class="n">4</span><div><b>검사</b><span class="d">빌드·화면 비교·접근성·반응형</span></div></li><li><span class="n">5</span><div><b>보고</b><span class="d">통과 / 확인 필요 / 미실행으로 표시</span></div></li></ol>
+  <ol class="steps"><li><span class="n">1</span><div><b>입력</b><span class="d">시안·명세서·대본 등록</span></div></li><li><span class="n">2</span><div><b>분석</b><span class="d">기존 프로젝트 읽기 전용 파악</span></div></li><li><span class="n">3</span><div><b>생성</b><span class="d">승인된 범위만 작성</span></div></li><li><span class="n">4</span><div><b>3중 검수</b><span class="d">픽셀·WCAG·다국어 확인</span></div></li><li><span class="n">5</span><div><b>보고</b><span class="d">통과 / 확인 필요 / 미실행 분리</span></div></li></ol>
 </section>
 
-<section class="section">
-  <div class="eyebrow v">03 · 실제 화면</div>
-  <h2 class="h2" style="margin-bottom:24px">실제로 쓰는 화면</h2>
-  <div class="shots">
-    <figure class="shot" data-lb="assets/images/portfolio/ai/publishing.png" href="assets/images/portfolio/ai/publishing.png">
-      <div class="shot__bar"><i></i><i></i><i></i><span>Publishing Agent</span></div>
-      <img src="assets/images/portfolio/ai/publishing.png" alt="Publishing Agent 화면" loading="lazy">
-      <figcaption>디자인에서 구현까지 5단계 작업 화면</figcaption>
-    </figure>
-    <figure class="shot" data-lb="assets/images/portfolio/ai/motion-home.png" href="assets/images/portfolio/ai/motion-home.png">
-      <div class="shot__bar"><i></i><i></i><i></i><span>Motion Agent</span></div>
-      <img src="assets/images/portfolio/ai/motion-home.png" alt="Motion Agent 화면" loading="lazy">
-      <figcaption>1,977개 모션을 분류·기술별로 탐색</figcaption>
-    </figure>
-    <figure class="shot" data-lb="assets/images/portfolio/ai/frontend.png" href="assets/images/portfolio/ai/frontend.png">
-      <div class="shot__bar"><i></i><i></i><i></i><span>Frontend Agent</span></div>
-      <img src="assets/images/portfolio/ai/frontend.png" alt="Frontend Agent 화면" loading="lazy">
-      <figcaption>구현 계획을 사람이 승인한 뒤에만 코드 생성</figcaption>
-    </figure></div>
+<section class="section ai-page" id="ai-principles">
+  <div class="eyebrow v">신뢰 기준</div>
+  <h2 class="h2" style="margin-bottom:24px">믿고 쓸 수 있게 만든 방식</h2>
+  <ul class="principles"><li><b>검증 우선</b><span>프로그램이 정상 종료됐다는 사실만으로 성공이라 보지 않고 빌드·픽셀·WCAG·다국어 결과 파일로 확인합니다. 실행하지 못한 검사는 '통과'가 아니라 '미실행'으로 분리 보고합니다.</span></li><li><b>기존 프로젝트 보호</b><span>승인된 범위 밖의 변경, 이미 수정 중이던 파일, 패키지·잠금 파일은 건드리지 않으며 검수 도구는 읽기 전용으로만 열람합니다.</span></li><li><b>안전한 실행</b><span>내 PC(127.0.0.1)에서만 열고, 비밀번호·키·개인정보를 코드와 기록에 남기지 않습니다.</span></li></ul>
 </section>
 
-<section class="section">
-  <div class="eyebrow v">04 · 프로그램 구성</div>
-  <h2 class="h2" style="margin-bottom:24px">주요 자동화 프로그램 상세</h2>
+<section class="section ai-page" id="ai-craft">
+  <div class="eyebrow v">한 사람의 작업 범위</div>
+  <h2 class="h2">한 명으로 충분한 이유</h2>
+  <p class="lead">시안을 받은 시점부터 화면이 동작하고 검수·영상으로 정리되는 전 과정을 혼자 이어서 수행합니다.</p>
+  <ul class="craft" style="margin-top:24px"><li data-n="01"><b>퍼블리싱</b><span>HTML·SCSS 퍼블리싱, 웹 표준·접근성·반응형·크로스브라우징</span></li><li data-n="02"><b>프론트 개발</b><span>Vue 3 중심 SPA, 컴포넌트 설계, 상태 관리, REST API 연동</span></li><li data-n="03"><b>모션 · 벡터 · 영상</b><span>1,725종 인터랙션, Lottie · dotLottie 벡터 모션, 9:16 쇼츠 제작 파이프라인</span></li><li data-n="04"><b>임시 서버(Mock API)</b><span>서버 없이 화면 완성, Node로 임시 API 서버 직접 구현</span></li><li data-n="05"><b>자동 검수 · 문서</b><span>시안 픽셀 비교, WCAG 접근성 진단, 7개 로케일 검수, 가이드 문서화</span></li>
+    <li data-n="+"><b>백엔드 (초급)</b><span>백엔드는 VO·DTO 정의와 API 연동까지 직접 다룹니다. Node 기반 API 서버(회원·예약·결제 모의·환불·후기)를 구현했고, Spring Boot 구조 설계도 진행하고 있습니다.</span></li></ul>
+</section>
+</div>
+
+<div class="ai-panel" id="panel-details" role="tabpanel" aria-labelledby="tab-btn-details" data-tab-panel="details" hidden>
+<section class="section" id="ai-details">
+  <div class="eyebrow v">프로그램 구성</div>
+  <h2 class="h2" style="margin-bottom:24px">자동화 프로그램 8종 상세</h2>
   <div class="grid2">
     <article class="bp">
       <div class="bp__top"><span>Publishing Agent</span><span class="badge v">운영 중</span></div>
@@ -213,47 +300,79 @@
       <p class="s">디자인 이미지를 올리면 기존 프로젝트의 구조와 규칙에 맞는 화면 코드를 만들고 검사합니다.</p>
       <div class="sup"><span class="sup__l">지원 환경</span><div class="sup__c"><em>Vue</em><em>Nuxt</em><em>React · Next.js</em><em>HTML · jQuery · SCSS</em><em>메일 HTML</em></div></div>
       <ul class="f"><li>한 번에 최대 10장을 순서대로 처리하고, 실패한 항목만 다시 실행</li><li>간격·글자 크기·색상 같은 디자인 규칙을 프로젝트별로 최대 100개 등록해 시안과 일관되게 생성</li><li>기존 프로젝트 보호: 패키지 자동 설치, Git 커밋·푸시, 배포, 자동 되돌리기는 하지 않음</li><li>Node.js 기반이며 Playwright로 실제 브라우저 검사, 데스크톱 앱(Electron) 구성도 포함</li></ul>
+      <a class="bp__play" href="#tool-publishing" data-play-tool="tool-publishing">실행 영상 바로 보기 ▶</a>
     </article>
     <article class="bp">
-      <div class="bp__top"><span>Frontend Agent</span><span class="badge v">구축 중</span></div>
+      <div class="bp__top"><span>Frontend Agent</span><span class="badge v">운영 중</span></div>
       <h3>프론트 개발 자동화 프로그램</h3><div class="role">화면 설명서 → 화면 동작 + 임시 서버</div>
       <p class="s">화면 설명서를 바탕으로 화면 동작과 임시 서버(Mock API)까지 만들어, 실제 서버가 나오기 전에도 프론트를 완성하고 검증합니다.</p>
       <div class="sup"><span class="sup__l">지원 환경</span><div class="sup__c"><em>Vue (JavaScript · TypeScript)</em><em>HTML · Ajax</em><em>임시 서버 4가지 상황</em></div></div>
-      <ul class="f"><li>Vue(JavaScript·TypeScript)와 HTML/Ajax 프로젝트를 수정 없이 읽기만 해서 분석</li><li>임시 서버는 성공·빈 값·오류·지연 4가지 상황으로 제공하고, 실제 서버가 나오면 주소만 바꿔 연결</li><li>작업 전후 파일을 비교해 계획에 없는 변경을 찾아내고, 정해지지 않은 항목은 추측하지 않고 '미해결'로 보고</li><li>퍼블리싱 프로그램과 코드를 섞지 않는 독립 프로그램 (외부 패키지 없이 Node.js 기본 기능만 사용)</li></ul>
+      <ul class="f"><li>Vue(JavaScript·TypeScript)와 HTML/Ajax 프로젝트를 수정 없이 읽기만 해서 분석</li><li>임시 서버는 성공·로딩·빈 값·오류 상황으로 제공하고, 실제 서버가 나오면 주소만 바꿔 연결</li><li>작업 전후 파일을 비교해 계획에 없는 변경을 찾아내고, 정해지지 않은 항목은 추측 없이 '미해결'로 보고</li><li>외부 패키지 없이 Node.js 기본 기능만으로 동작하는 독립 파이프라인</li></ul>
+      <a class="bp__play" href="#tool-frontend" data-play-tool="tool-frontend">실행 영상 바로 보기 ▶</a>
     </article>
     <article class="bp">
       <div class="bp__top"><span>Motion Agent</span><span class="badge v">운영 중</span></div>
-      <h3>모션 자동화 프로그램</h3><div class="role">모션 선택 → 코드</div>
-      <p class="s">웹 모션을 카드로 둘러보고, 옵션을 조절해 보고, 바로 쓸 수 있는 코드로 내려받습니다.</p>
-      <div class="sup"><span class="sup__l">내보내기 형식</span><div class="sup__c"><em>HTML</em><em>Vue 3</em><em>React</em><em>Next.js</em><em>Svelte</em><em>Tailwind</em><em>CSS</em><em>GSAP</em></div></div>
-      <ul class="f"><li>3D·스크롤·호버·텍스트·로딩·제스처·스프라이트·전체 화면 장면 등 16개 분류</li><li>빌드 도구 없이 HTML·CSS·JavaScript만으로 동작하며, GSAP 핵심 기능과 호환되는 미리보기 엔진을 직접 작성</li><li>사용자 코드는 격리된 화면(sandbox iframe)에서만 실행</li></ul>
+      <h3>모션 라이브러리 &amp; 코드 변환</h3><div class="role">1,725종 모션 선택 → 11종 코드</div>
+      <p class="s">1,725종 웹 인터랙션을 오프라인 번들로 둘러보고 나란히 비교·조절해 바로 쓸 수 있는 코드로 내려받습니다.</p>
+      <div class="sup"><span class="sup__l">내보내기 11종</span><div class="sup__c"><em>HTML</em><em>Vue 3</em><em>React</em><em>Next.js</em><em>Svelte</em><em>Tailwind</em><em>CSS</em><em>GSAP</em><em>TypeScript</em></div></div>
+      <ul class="f"><li>3D·스크롤·호버·텍스트·로딩·제스처·스프라이트 등 16개 카테고리 분류</li><li>Duration·Easing·강도를 실시간 조절하고 두 모션을 나란히 비교</li><li>사용자 코드는 격리된 화면(sandbox iframe)에서만 실행해 보안 유지</li></ul>
+      <a class="bp__play" href="#tool-motion" data-play-tool="tool-motion">실행 영상 바로 보기 ▶</a>
     </article>
     <article class="bp">
-      <div class="bp__top"><span>Backend Agent</span><span class="badge v">설계 중</span></div>
-      <h3>백엔드 자동화 프로그램</h3><div class="role">API 설명서 → 서버 코드</div>
-      <p class="s">프론트에서 정한 API 설명서를 기준으로 Spring Boot 서버를 만드는 프로그램을 설계하고 있습니다.</p>
+      <div class="bp__top"><span>AI Lottie Studio</span><span class="badge v">운영 중</span></div>
+      <h3>벡터 모션 · 크로스플랫폼 QA</h3><div class="role">프롬프트 · 66종 프리셋 → Lottie / dotLottie</div>
+      <p class="s">프롬프트나 66종 실무 프리셋으로 벡터 애니메이션을 제작하고, Web·iOS·Android 동시 QA 후 통합 코드로 내보냅니다.</p>
+      <div class="sup"><span class="sup__l">내보내기 · QA</span><div class="sup__c"><em>Vue 3</em><em>React · Next.js</em><em>SwiftUI</em><em>Android Compose</em><em>dotLottie</em></div></div>
+      <ul class="f"><li>6단계 파이프라인(의도 분석 → 모션 플래닝 → DSL 정규화 → 컴파일 → QA 보정 → 패키징)</li><li>Web·iOS·Android 호환성 점검 및 0~100점 품질 루브릭·1클릭 자동 보정 지원</li><li>로컬 규칙 엔진을 기본으로 동작하며 선택형 AI CLI 연동 지원</li></ul>
+      <a class="bp__play" href="#tool-lottie" data-play-tool="tool-lottie">실행 영상 바로 보기 ▶</a>
+    </article>
+    <article class="bp">
+      <div class="bp__top"><span>접근성 에이전트</span><span class="badge v">운영 중</span></div>
+      <h3>로컬 웹 접근성 진단 콘솔</h3><div class="role">읽기 전용 폴더·URL → WCAG 진단 &amp; 프리뷰</div>
+      <p class="s">원본 소스를 수정하지 않고 PC·태블릿·모바일 해상도에서 KWCAG 2.2 / WCAG 2.1 Level AA 접근성 결함을 진단합니다.</p>
+      <div class="sup"><span class="sup__l">진단 · 산출물</span><div class="sup__c"><em>KWCAG 2.2 / WCAG 2.1 AA</em><em>수정 코드 대조</em><em>캡처 좌표 프리뷰</em><em>MD · HTML · JSON</em></div></div>
+      <ul class="f"><li>심각도 분포와 미검증 항목 가드(OMISSION_FALSE_PASS_FORBIDDEN_GUARD) 분리 표기</li><li>문제가 있는 원본 코드와 권장 수정 코드를 나란히 비교</li><li>실제 브라우저 캡처 위에서 결함 요소 좌표와 DOM 선택자를 바로 확인</li></ul>
+      <a class="bp__play" href="#tool-accessibility" data-play-tool="tool-accessibility">실행 영상 바로 보기 ▶</a>
+    </article>
+    <article class="bp">
+      <div class="bp__top"><span>PixelCheck</span><span class="badge v">운영 중</span></div>
+      <h3>시안 · 구현 픽셀 비교 스튜디오</h3><div class="role">기준 PNG vs 작업 화면 → 오차·수정 CSS</div>
+      <p class="s">디자인 시안 PNG와 작업 결과(URL·폴더·ZIP)를 나란히·오버레이·슬라이더·반전 4가지 방식으로 대조합니다.</p>
+      <div class="sup"><span class="sup__l">비교 기능</span><div class="sup__c"><em>4종 비교 보기</em><em>일치율 산출</em><em>1:1 실측 px 분석</em><em>CSS 수정 제안</em></div></div>
+      <ul class="f"><li>전체 일치율과 번호별 차이 영역을 자동 탐지해 우선순위 리스트로 제시</li><li>선택한 차이 영역을 1:1 확대해 여백·글자 크기·색상 실측 오차를 수치화</li><li>시안 대조와 함께 마크업·반응형 기본 품질 점검 탭 제공</li></ul>
+      <a class="bp__play" href="#tool-pixel-check" data-play-tool="tool-pixel-check">실행 영상 바로 보기 ▶</a>
+    </article>
+    <article class="bp">
+      <div class="bp__top"><span>LocaleLens</span><span class="badge v">운영 중</span></div>
+      <h3>다국어 UI · 레이아웃 검수</h3><div class="role">7개 로케일 동시 비교 · RTL 분석</div>
+      <p class="s">한국어 UI를 다국어로 확장할 때 생기는 버튼 넘침, 말줄임 깨짐, 번역 키 누락, RTL 배치 오류를 한 화면에서 잡아냅니다.</p>
+      <div class="sup"><span class="sup__l">검수 대상</span><div class="sup__c"><em>ko · en · zh · ja · de · ar · pseudo</em><em>번역 키 추출</em><em>RTL 전환</em><em>원인 인스펙터</em></div></div>
+      <ul class="f"><li>기존 프로젝트의 다국어 전환 후보와 번역 키 사용 위치를 먼저 자동 추출</li><li>4종 뷰포트 × 7개 로케일 매트릭스로 텍스트 팽창 및 깨짐 즉시 확인</li><li>아랍어(ar) RTL 전환 검수와 결함 원인별 수정 제안 제공</li></ul>
+      <a class="bp__play" href="#tool-locale-lens" data-play-tool="tool-locale-lens">실행 영상 바로 보기 ▶</a>
+    </article>
+    <article class="bp">
+      <div class="bp__top"><span>AI 스튜디오</span><span class="badge v">운영 중</span></div>
+      <h3>우리들의 고양이 사무실 · 영상 제작실</h3><div class="role">대본·포맷 → 9:16 프리뷰 · MP4 렌더</div>
+      <p class="s">3층 14개 전문실 협업 구조로 대본 각색부터 장면, 사운드, 9:16 실시간 미리보기, 3~60초 MP4 출력까지 한 작업실에서 관리합니다.</p>
+      <div class="sup"><span class="sup__l">제작 구성</span><div class="sup__c"><em>14개 전문실</em><em>33개 파이프라인 관제</em><em>9:16 실시간 캔버스</em><em>MP4 출력 · 승인</em></div></div>
+      <ul class="f"><li>뉴스·카툰·동화·팩트 브리핑 4종 포맷 덱으로 즉시 작업 시작</li><li>실제 MP4 재생 검수와 3항목 체크 확인 후에만 최종 릴리스 승인</li><li>고양이 담당자 로스터와 33개 파이프라인 자가진단 상태 관제 포함</li></ul>
+      <a class="bp__play" href="#tool-studio" data-play-tool="tool-studio">실행 영상 바로 보기 ▶</a>
+    </article>
+    <article class="bp">
+      <div class="bp__top"><span>Backend Agent · 차기 설계</span><span class="badge v">설계 중</span></div>
+      <h3>백엔드 자동화 프로그램</h3><div class="role">API 설명서 → Spring Boot 3 서버 구조</div>
+      <p class="s">프론트와 합의한 API 설명서를 기준으로 Spring Boot 서버를 생성하는 파이프라인을 설계 중입니다.</p>
       <div class="sup"><span class="sup__l">설계 구성</span><div class="sup__c"><em>Spring Boot 3</em><em>Java 17</em><em>MyBatis</em><em>Oracle</em><em>Flyway</em></div></div>
-      <ul class="f"><li>서버 세션 쿠키 + CSRF 인증, 금액은 정수 원화, SQL은 파라미터 바인딩만 허용하는 규칙을 문서로 정리</li><li>아직 서버 코드를 만드는 단계는 아니며, API 설명서 해석기와 프로젝트 분석기까지 구현</li></ul>
-    </article></div>
+      <ul class="f"><li>서버 세션 쿠키 + CSRF 인증, 정수 원화 처리, 파라미터 바인딩 SQL 규칙을 문서화하고 API 해석기·분석기까지 구현</li></ul>
+    </article>
+  </div>
 </section>
+</div>
 
-<section class="section ai-page">
-  <div class="eyebrow v">05 · 신뢰 기준</div>
-  <h2 class="h2" style="margin-bottom:24px">믿고 쓸 수 있게 만든 방식</h2>
-  <ul class="principles"><li><b>검증 우선</b><span>프로그램이 정상 종료됐다는 사실만으로 성공이라 보지 않고 결과 파일로 확인합니다. 실행하지 못한 검사는 '통과'가 아니라 '미실행'으로 보고합니다.</span></li><li><b>기존 프로젝트 보호</b><span>승인된 범위 밖의 변경, 이미 수정 중이던 파일, 패키지·잠금 파일은 건드리지 않습니다.</span></li><li><b>안전한 실행</b><span>내 PC(127.0.0.1)에서만 열고, 비밀번호·키·개인정보를 코드와 기록에 남기지 않습니다.</span></li></ul>
-</section>
-
-<section class="section ai-page">
-  <div class="eyebrow v">06 · 한 사람의 작업 범위</div>
-  <h2 class="h2">한 명으로 충분한 이유</h2>
-  <p class="lead">시안을 받은 시점부터 화면이 동작하는 상태로 넘기기까지의 과정을 혼자 이어서 수행합니다.</p>
-  <ul class="craft" style="margin-top:24px"><li data-n="01"><b>퍼블리싱</b><span>HTML·SCSS 퍼블리싱, 웹 표준·접근성·반응형·크로스브라우징</span></li><li data-n="02"><b>프론트 개발</b><span>Vue 3 중심 SPA, 컴포넌트 설계, 상태 관리, REST API 연동</span></li><li data-n="03"><b>모션·인터랙션</b><span>GSAP·CSS·Canvas 인터랙션, 마이크로 애니메이션</span></li><li data-n="04"><b>임시 서버(Mock API)</b><span>서버 없이 화면 완성, Node로 임시 API 서버 직접 구현</span></li><li data-n="05"><b>검증·문서</b><span>접근성·반응형 검사, 가이드 문서화</span></li>
-    <li data-n="+"><b>백엔드 (초급)</b><span>백엔드는 VO·DTO 정의와 API 연동까지 직접 다룹니다. Node 기반 API 서버(회원·예약·결제 모의·환불·후기)를 구현했고, Spring Boot 구조 설계도 진행하고 있습니다.</span></li></ul>
-</section>
-
-<section class="section">
-  <div class="eyebrow v">07 · 만든 것들</div>
-  <h2 class="h2">직접 만든 것들</h2>
+<div class="ai-panel" id="panel-books" role="tabpanel" aria-labelledby="tab-btn-books" data-tab-panel="books" hidden>
+<section class="section" id="ai-works">
+  <div class="eyebrow v">만든 것들</div>
+  <h2 class="h2">출간 전자책과 직접 만든 프로젝트</h2>
   <div class="sub-h" id="ai-books">출간 전자책 5종 · 알라딘 · 교보문고 · 유페이퍼</div>
   <div class="books-grid">
     <article class="bcard">
@@ -360,6 +479,7 @@
   <ul class="works3"><li><b>쿡몬</b><span class="tag">Nuxt 4 · Vue 3</span><p>어르신의 손맛 수업을 1:1 화상으로 예약하는 앱. 25개 화면에서 예약, 결제(모의), 환불, 후기, 선생님 심사, 정산까지 연결하고 임시 서버와 실제 서버 모드를 전환</p></li><li><b>쿡몬 API 서버</b><span class="tag">Node.js</span><p>외부 패키지 없이 만든 임시 백엔드. 회원·수업·예약·결제(모의)·환불·알림, 로그인 토큰, 운영자 권한을 처리</p></li><li><b>Project Ember</b><span class="tag">Vue 3 · Vite</span><p>웹 RPG 게임</p></li><li><b>Keepsake</b><span class="tag">Capacitor · IndexedDB</span><p>서버 없이 소중한 사진만 모아 두는 오프라인 안드로이드 앱 (내보내기 백업 지원)</p></li><li><b>해영독스</b><span class="tag">Node.js</span><p>HWP(3.x·5.x)·HWPX·PDF·XLSX·CSV를 PC 안에서 읽고 검색하는 문서 보기 프로그램</p></li><li><b>블로그 스튜디오 · 점심 룰렛</b><span class="tag">HTML · jQuery · SCSS</span><p>사진으로 블로그 글을 만드는 도구와, 카카오톡 공유를 붙인 점심 메뉴 룰렛</p></li></ul><div class="sub-h">제작 도구</div>
   <ul class="works3"><li><b>프롬프트 작업함</b><span class="tag">Node.js</span><p>프로젝트별 AI 지시문을 대기열로 관리하고 예약한 시각에 Codex·Claude Code·Antigravity로 자동 실행. 실행 전 사전 점검, 실패 시 재시도</p></li><li><b>Figma 프레임 내보내기</b><span class="tag">TypeScript · Figma 플러그인</span><p>선택한 Figma 프레임을 PNG, HTML, CSS, SVG 파일로 내보내는 플러그인</p></li><li><b>태수 AI 전략본부</b><span class="tag">Node.js</span><p>대상 프로젝트를 골라 AI 작업을 시작하고 진행 상황·변경 파일·빌드 결과를 확인하는 화면</p></li><li><b>시작 템플릿 7종</b><span class="tag">Nuxt · Vue · Next · jQuery</span><p>HTML+jQuery+SCSS, Nuxt(JS·TS), Vue+Vite, Next 시작 템플릿으로 새 프로젝트 준비 시간을 단축</p></li><li><b>이력서·포트폴리오 생성기</b><span class="tag">Node.js</span><p>한 곳의 데이터에서 이력서와 포트폴리오 페이지를 만들고 PDF·DOC·HWP로 내보내는 도구 (지금 보시는 페이지)</p></li></ul>
 </section>
+</div>
 
 <section class="cta-band">
   <div><h2>업무 자동화 프로그램이 필요하다면</h2><p>설계부터 구현, 검증 자동화까지 직접 만들어 운영해 본 경험이 있습니다.</p></div>
@@ -367,50 +487,137 @@
     <a class="btn c" href="frontend.html">프론트엔드 보기 →</a>
     <a class="btn v" href="ai.html">AI 자동화 보기 →</a>
     <a class="btn ghost" href="archive.html">경력·작업물</a>
-    <a class="btn ghost" href="mailto:dlxotniocu@naver.com">dlxotniocu@naver.com</a>
+    <a class="btn ghost" href="mailto:dlxotniocu@naver.com">메일 보내기 ↗</a>
+    <button class="btn ghost" type="button" data-copy-email="dlxotniocu@naver.com">dlxotniocu@naver.com 복사</button>
   </div>
 </section>
-<dialog class="demo-player" id="demo-player" aria-labelledby="demo-player-title">
-  <div class="demo-player__head">
-    <h2 id="demo-player-title">AI 도구 데모</h2>
+<dialog class="tool-player" id="tool-player" aria-labelledby="tool-player-title">
+  <div class="tool-player__head">
+    <h2 id="tool-player-title">AI 도구 실행 영상</h2>
     <form method="dialog"><button class="btn ghost" type="submit" autofocus>닫기</button></form>
   </div>
-  <div class="demo-player__media"></div>
-  <div class="demo-player__foot"><a class="btn ghost" target="_blank" rel="noopener">YouTube에서 보기 ↗</a></div>
+  <div class="tool-player__media"></div>
+  <div class="tool-player__foot"><a class="btn ghost" target="_blank" rel="noopener">YouTube에서 보기 ↗</a></div>
 </dialog>
 </main>
 <footer><div class="wrap"><span>이태수 포트폴리오</span><span>프론트엔드 15년 · AI 업무 자동화</span></div></footer>
 <script src="assets/js/portfolio.js"></script>
 <script>
 (() => {
-  const gallery = document.querySelector(".demo-grid");
-  const player = document.getElementById("demo-player");
-  if (typeof player.showModal !== "function" || location.protocol === "file:") return;
+  const tabList = document.getElementById("ai-tabs");
+  const tabAnchor = document.getElementById("ai-tab-anchor");
+  const tabButtons = tabList ? [...tabList.querySelectorAll("[data-tab-target]")] : [];
+  const tabPanels = [...document.querySelectorAll("[data-tab-panel]")];
 
-  const heading = document.getElementById("demo-player-title");
-  const media = player.querySelector(".demo-player__media");
-  const externalLink = player.querySelector(".demo-player__foot a");
+  function activateTab(target, options = {}) {
+    if (!tabButtons.length || !tabPanels.length) return;
+    const isAll = target === "all";
+    tabButtons.forEach((btn) => {
+      const active = btn.getAttribute("data-tab-target") === target;
+      btn.setAttribute("aria-selected", String(active));
+    });
+    tabPanels.forEach((panel) => {
+      const show = isAll || panel.getAttribute("data-tab-panel") === target;
+      panel.hidden = !show;
+      if (show && options.animate) {
+        panel.classList.remove("is-entering");
+        void panel.offsetWidth;
+        panel.classList.add("is-entering");
+      }
+    });
+    if (options.scroll && tabAnchor) {
+      const stickyOffset = window.innerWidth > 960 ? 72 : 108;
+      const top = tabAnchor.getBoundingClientRect().top + window.scrollY - stickyOffset;
+      if (window.scrollY > top) window.scrollTo({ top, behavior: "auto" });
+    }
+  }
+
+  function resolveTabForHash(hash) {
+    if (!hash) return null;
+    if (hash === "#ai-all") return "all";
+    if (hash === "#ai-usage") return "usage";
+    if (hash === "#ai-flow" || hash === "#ai-principles" || hash === "#ai-craft") return "flow";
+    if (hash === "#ai-details") return "details";
+    if (hash === "#ai-books" || hash === "#ai-works") return "books";
+    if (hash === "#ai-tools" || hash === "#ai-screens" || hash.startsWith("#tool-")) return "videos";
+    return null;
+  }
+
+  if (tabList) {
+    tabList.addEventListener("click", (event) => {
+      const btn = event.target.closest("[data-tab-target]");
+      if (!btn) return;
+      const target = btn.getAttribute("data-tab-target");
+      activateTab(target, { animate: true, scroll: true });
+    });
+
+    tabList.addEventListener("keydown", (event) => {
+      const idx = tabButtons.indexOf(document.activeElement);
+      if (idx === -1) return;
+      let next = null;
+      if (event.key === "ArrowRight") next = tabButtons[(idx + 1) % tabButtons.length];
+      else if (event.key === "ArrowLeft") next = tabButtons[(idx - 1 + tabButtons.length) % tabButtons.length];
+      else if (event.key === "Home") next = tabButtons[0];
+      else if (event.key === "End") next = tabButtons[tabButtons.length - 1];
+      if (!next) return;
+      event.preventDefault();
+      next.focus();
+      activateTab(next.getAttribute("data-tab-target"), { animate: true });
+    });
+  }
+
+  const initialTab = resolveTabForHash(location.hash);
+  if (initialTab) activateTab(initialTab);
+  window.addEventListener("hashchange", () => {
+    const hashTab = resolveTabForHash(location.hash);
+    if (hashTab) activateTab(hashTab, { animate: true });
+  });
+
+  const gallery = document.getElementById("tool-grid");
+  const player = document.getElementById("tool-player");
+  if (!gallery || !player || typeof player.showModal !== "function" || location.protocol === "file:") return;
+
+  const heading = document.getElementById("tool-player-title");
+  const media = player.querySelector(".tool-player__media");
+  const externalLink = player.querySelector(".tool-player__foot a");
   let activeLink;
 
-  gallery.addEventListener("click", (event) => {
-    const link = event.target.closest(".demo-card__link");
-    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-
+  function openVideo(link, returnFocusEl) {
     const videoId = new URL(link.href).searchParams.get("v");
     const title = link.querySelector("h3").textContent;
     const iframe = document.createElement("iframe");
     iframe.src = "https://www.youtube-nocookie.com/embed/" + videoId + "?autoplay=1";
-    iframe.title = title + " 데모 영상";
+    iframe.title = title + " 실행 영상";
     iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
 
-    event.preventDefault();
-    activeLink = link;
-    heading.textContent = title;
+    activeLink = returnFocusEl || link;
+    heading.textContent = title + " · 실행 영상";
     externalLink.href = link.href;
     player.showModal();
     media.replaceChildren(iframe);
+  }
+
+  gallery.addEventListener("click", (event) => {
+    const link = event.target.closest(".tool-card__link");
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    openVideo(link, link);
+  });
+
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-play-tool]");
+    if (!trigger || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const targetCard = document.getElementById(trigger.getAttribute("data-play-tool"));
+    const link = targetCard?.querySelector(".tool-card__link");
+    if (!link) return;
+    event.preventDefault();
+    openVideo(link, trigger);
+  });
+
+  player.addEventListener("click", (event) => {
+    if (event.target === player) player.close();
   });
 
   player.addEventListener("close", () => {
