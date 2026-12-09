@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI 업무 자동화 · 이태수 포트폴리오</title>
-<meta name="description" content="퍼블리싱·프론트·모션·백엔드 작업을 대신하는 자동화 프로그램을 직접 설계·구현한 내용과 검증 방식.">
+<meta name="description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 쇼츠 제작에 활용하는 AI 도구 데모와 출간 전자책.">
 <meta name="theme-color" content="#0d0e13">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI 업무 자동화 · 이태수 포트폴리오">
-<meta property="og:description" content="퍼블리싱·프론트·모션·백엔드 작업을 대신하는 자동화 프로그램을 직접 설계·구현한 내용과 검증 방식.">
+<meta property="og:description" content="화면 구현, 디자인·접근성·다국어 검수, 모션과 쇼츠 제작에 활용하는 AI 도구 데모와 출간 전자책.">
 <link rel="icon" href="assets/images/ico_ts.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
@@ -21,19 +21,125 @@
 <header class="nav"><div class="wrap nav__in">
   <a class="brand" href="index.html"><b>이태수</b><span>프론트엔드 · AI 자동화</span></a>
   <nav class="nav__links"><a href="index.html" class="">소개</a><a href="frontend.html" class="">프론트엔드</a><a href="ai.html" class="on ai" aria-current="page">AI 자동화</a><a href="archive.html" class="">경력·작업물</a></nav>
-  <span class="status"><i></i>2026.11 업데이트</span>
+  <span class="status"><i></i>2026.12 업데이트</span>
   <button class="theme" type="button" id="theme" aria-label="화면 밝기 전환"><span class="t-dark">☀ 밝게</span><span class="t-light">☾ 어둡게</span></button>
   <a class="nav__cta" href="mailto:dlxotniocu@naver.com">연락하기</a>
 </div></header>
 <main class="wrap" id="main" tabindex="-1">
 
 <section class="phero ai">
-  <div class="eyebrow v">AI가 일하는 시스템을 만드는 개발자</div>
-  <h1>AI를 쓰는 개발자가 아니라, AI가 일할 수 있는 시스템을 만드는 개발자</h1>
-  <p class="sub">15년간 프론트엔드를 하며 가장 시간이 많이 드는 일을, AI가 규칙에 맞게 일하고 스스로 검사까지 마치는 프로그램으로 만들었습니다. 디자인 시안에서 화면 코드, 모션, 화면 동작까지 이어지고, 결과는 검사를 통과한 뒤에만 완료로 보고합니다.</p>
-  <div class="tags"><span class="tag">작업 자동화 프로그램 설계·개발</span><span class="tag">AI에게 일을 맡기는 지시문(프롬프트) 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">빌드·화면·접근성 자동 검사</span><span class="tag">내 PC에서 안전하게 실행</span><span class="tag">AI 실무·입문 전자책 4종 출간 (알라딘·교보문고·유페이퍼)</span></div>
-  <ul class="metrics"><li class="metric"><b>3종</b><span>직접 만든 자동화 프로그램</span></li><li class="metric"><b>1,977개</b><span>모션 샘플 · 코드 8종으로 내보내기</span></li><li class="metric"><b>5가지</b><span>퍼블리싱 지원 환경 · Vue · React · HTML 외</span></li><li class="metric"><b>16개</b><span>모션 분류 (3D·스크롤·호버·텍스트 등)</span></li></ul>
-  <p class="lead" style="margin-top:24px">디자인 시안 한 장에서 시작해 화면 코드, 임시 서버(Mock API), 모션, 빌드·접근성·반응형 검사까지 이어지는 작업을 프로그램으로 자동화했습니다. 빠르게 만드는 것만이 목표가 아니라, 기존 프로젝트의 구조와 규칙을 지키고 검사 결과를 있는 그대로 알려 주도록 만든 점이 핵심입니다.</p>
+  <div class="eyebrow v">프론트엔드 · AI 업무 자동화</div>
+  <h1>화면 구현부터 영상 제작까지, 직접 만든 AI 도구</h1>
+  <p class="sub">프론트엔드 실무에서 반복하던 화면 구현과 검수 과정을 도구로 만들었습니다. 모션을 제작하고, 대본에서 쇼츠를 완성하는 작업도 자동화했습니다.</p>
+  <div class="ai-hero__links">
+    <a class="btn v" href="#ai-demos">데모 영상 보기 ↓</a>
+    <a class="btn ghost" href="#ai-books">전자책 5종 ↓</a>
+  </div>
+  <div class="tags"><span class="tag">작업 자동화 프로그램 설계·개발</span><span class="tag">AI에게 일을 맡기는 지시문(프롬프트) 설계</span><span class="tag">Codex · Claude Code · Antigravity 연동</span><span class="tag">빌드·화면·접근성 자동 검사</span><span class="tag">내 PC에서 실행</span></div>
+  <ul class="metrics"><li class="metric"><b>8개</b><span>직접 만든 AI 도구 데모</span></li><li class="metric"><b>1,977개</b><span>모션 샘플 · 코드 8종으로 내보내기</span></li><li class="metric"><b>5가지</b><span>퍼블리싱 지원 환경 · Vue · React · HTML 외</span></li><li class="metric"><b>16개</b><span>모션 분류 (3D·스크롤·호버·텍스트 등)</span></li></ul>
+</section>
+
+<section class="section ai-demos" id="ai-demos" aria-labelledby="demo-heading">
+  <h2 class="h2" id="demo-heading">AI 도구 데모</h2>
+  <p class="lead">도구를 선택하면 이 페이지에서 시연 영상을 볼 수 있습니다.</p>
+  <div class="demo-grid">
+    <article class="card demo-card" id="demo-publishing">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=YQfOrfSwdbw" target="_blank" rel="noopener" aria-label="Publishing Agent 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/publishing.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>Publishing Agent</h3>
+          <p>디자인 시안을 화면 코드로 만들고 검수합니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-frontend">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=vYifwUMWgkk" target="_blank" rel="noopener" aria-label="Frontend Agent 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/frontend.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>Frontend Agent</h3>
+          <p>화면 명세로 동작을 구현하고 Mock API로 검증합니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-motion">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=8na7XnlHccc" target="_blank" rel="noopener" aria-label="Motion Agent 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/motion.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>Motion Agent</h3>
+          <p>웹 모션을 비교하고 프로젝트에 맞는 코드로 내보냅니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-lottie">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=HJR01Z_gpo4" target="_blank" rel="noopener" aria-label="AI Lottie Studio 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/lottie.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>AI Lottie Studio</h3>
+          <p>Lottie를 만들고 Web·iOS·Android 호환성을 확인합니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-accessibility">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=yE9Yxh267SA" target="_blank" rel="noopener" aria-label="접근성 에이전트 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/accessibility.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>접근성 에이전트</h3>
+          <p>접근성 문제의 화면 위치와 권장 수정 코드를 확인합니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-pixel-check">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=sdXnX30YYUg" target="_blank" rel="noopener" aria-label="PixelCheck 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/pixel-check.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>PixelCheck</h3>
+          <p>디자인 시안과 구현 화면의 차이를 픽셀 단위로 봅니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-locale-lens">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=QfB1veuUBao" target="_blank" rel="noopener" aria-label="LocaleLens 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/locale-lens.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>LocaleLens</h3>
+          <p>번역 키 누락과 다국어 화면의 레이아웃을 검사합니다.</p>
+        </div>
+      </a>
+    </article>
+    <article class="card demo-card" id="demo-studio">
+      <a class="demo-card__link" href="https://www.youtube.com/watch?v=Vpxb1vqiUl0" target="_blank" rel="noopener" aria-label="AI 스튜디오 데모 재생">
+        <div class="demo-card__media">
+          <img src="./assets/images/portfolio/ai-demos/studio.webp" alt="" width="768" height="432" loading="lazy">
+          <span class="demo-card__play" aria-hidden="true">재생</span>
+        </div>
+        <div class="demo-card__body">
+          <h3>AI 스튜디오</h3>
+          <p>대본부터 장면 구성, 9:16 미리보기, 쇼츠 출력까지 진행합니다.</p>
+        </div>
+      </a>
+    </article>
+  </div>
 </section>
 
 <section class="section">
@@ -99,7 +205,7 @@
 
 <section class="section">
   <div class="eyebrow v">04 · 프로그램 구성</div>
-  <h2 class="h2" style="margin-bottom:24px">자동화 프로그램 4종</h2>
+  <h2 class="h2" style="margin-bottom:24px">주요 자동화 프로그램 상세</h2>
   <div class="grid2">
     <article class="bp">
       <div class="bp__top"><span>Publishing Agent</span><span class="badge v">운영 중</span></div>
@@ -148,11 +254,11 @@
 <section class="section">
   <div class="eyebrow v">07 · 만든 것들</div>
   <h2 class="h2">직접 만든 것들</h2>
-  <div class="sub-h">출간 전자책 4종 (eBook) · 알라딘 · 교보문고 · 유페이퍼</div>
+  <div class="sub-h" id="ai-books">출간 전자책 5종 · 알라딘 · 교보문고 · 유페이퍼</div>
   <div class="books-grid">
     <article class="bcard">
       <div class="bcard__thumb">
-        <img src="assets/images/portfolio/books/book-cat-office.jpg" alt="고양이 AI 사무소에 어서 오세요 표지" loading="lazy">
+        <img src="./assets/images/portfolio/books/book-cat-office.jpg" alt="고양이 AI 사무소에 어서 오세요 표지" loading="lazy">
       </div>
       <div class="bcard__body">
         <div class="bcard__chips">
@@ -170,10 +276,9 @@
         </div>
       </div>
     </article>
-
     <article class="bcard">
       <div class="bcard__thumb">
-        <img src="assets/images/portfolio/books/book-voice-app.jpg" alt="말로 만드는 첫 앱 표지" loading="lazy">
+        <img src="./assets/images/portfolio/books/book-voice-app.jpg" alt="말로 만드는 첫 앱 표지" loading="lazy">
       </div>
       <div class="bcard__body">
         <div class="bcard__chips">
@@ -191,10 +296,9 @@
         </div>
       </div>
     </article>
-
     <article class="bcard">
       <div class="bcard__thumb">
-        <img src="assets/images/portfolio/books/book-trip-planner.jpg" alt="10분 만에 만드는 여행 계획 앱 표지" loading="lazy">
+        <img src="./assets/images/portfolio/books/book-trip-planner.jpg" alt="10분 만에 만드는 여행 계획 앱 표지" loading="lazy">
       </div>
       <div class="bcard__body">
         <div class="bcard__chips">
@@ -212,10 +316,9 @@
         </div>
       </div>
     </article>
-
     <article class="bcard">
       <div class="bcard__thumb">
-        <img src="assets/images/portfolio/books/book-cat-video.jpg" alt="고양이 AI 영상실 표지" loading="lazy">
+        <img src="./assets/images/portfolio/books/book-cat-video.jpg" alt="고양이 AI 영상실 표지" loading="lazy">
       </div>
       <div class="bcard__body">
         <div class="bcard__chips">
@@ -230,6 +333,24 @@
           <a class="bcard__btn aladin" href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408248964" target="_blank" rel="noopener noreferrer">알라딘 구매 →</a>
           <a class="bcard__btn kyobo" href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013884859" target="_blank" rel="noopener noreferrer">교보문고 구매 →</a>
           <a class="bcard__btn upaper" href="https://dlxotniocu.upaper.kr/content/1230205" target="_blank" rel="noopener noreferrer">유페이퍼 →</a>
+        </div>
+      </div>
+    </article>
+    <article class="bcard">
+      <div class="bcard__thumb">
+        <img src="./assets/images/portfolio/books/book-first-grandchild-album.jpg" alt="알버트와 앨리스의 첫 손주 앨범 표지" loading="lazy">
+      </div>
+      <div class="bcard__body">
+        <div class="bcard__chips">
+          <span class="badge v">eBook</span>
+          <span class="tag">2026.12</span>
+          <span class="tag">저자 삼치마요</span>
+        </div>
+        <h3>알버트와 앨리스의 첫 손주 앨범</h3>
+        <div class="bcard__sub">컴퓨터 구매부터 AI로 만드는 가족 사진 앨범까지</div>
+        <p>컴퓨터를 고르고 윈도우를 설정하는 일부터 시작해, ChatGPT와 함께 손주 사진 앨범을 만드는 입문서입니다. 큰 글씨와 단계별 그림을 따라 사진에 날짜와 메모를 붙이고, 가족과 나눌 PDF를 만들어 봅니다.</p>
+        <div class="bcard__links">
+          <a class="bcard__btn upaper" href="https://dlxotniocu.upaper.kr/content/1232533" target="_blank" rel="noopener noreferrer">유페이퍼 →</a>
         </div>
       </div>
     </article>
@@ -249,8 +370,54 @@
     <a class="btn ghost" href="mailto:dlxotniocu@naver.com">dlxotniocu@naver.com</a>
   </div>
 </section>
+<dialog class="demo-player" id="demo-player" aria-labelledby="demo-player-title">
+  <div class="demo-player__head">
+    <h2 id="demo-player-title">AI 도구 데모</h2>
+    <form method="dialog"><button class="btn ghost" type="submit" autofocus>닫기</button></form>
+  </div>
+  <div class="demo-player__media"></div>
+  <div class="demo-player__foot"><a class="btn ghost" target="_blank" rel="noopener">YouTube에서 보기 ↗</a></div>
+</dialog>
 </main>
 <footer><div class="wrap"><span>이태수 포트폴리오</span><span>프론트엔드 15년 · AI 업무 자동화</span></div></footer>
 <script src="assets/js/portfolio.js"></script>
+<script>
+(() => {
+  const gallery = document.querySelector(".demo-grid");
+  const player = document.getElementById("demo-player");
+  if (typeof player.showModal !== "function" || location.protocol === "file:") return;
+
+  const heading = document.getElementById("demo-player-title");
+  const media = player.querySelector(".demo-player__media");
+  const externalLink = player.querySelector(".demo-player__foot a");
+  let activeLink;
+
+  gallery.addEventListener("click", (event) => {
+    const link = event.target.closest(".demo-card__link");
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+    const videoId = new URL(link.href).searchParams.get("v");
+    const title = link.querySelector("h3").textContent;
+    const iframe = document.createElement("iframe");
+    iframe.src = "https://www.youtube-nocookie.com/embed/" + videoId + "?autoplay=1";
+    iframe.title = title + " 데모 영상";
+    iframe.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    iframe.allowFullscreen = true;
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+
+    event.preventDefault();
+    activeLink = link;
+    heading.textContent = title;
+    externalLink.href = link.href;
+    player.showModal();
+    media.replaceChildren(iframe);
+  });
+
+  player.addEventListener("close", () => {
+    media.replaceChildren();
+    activeLink?.focus({ preventScroll: true });
+  });
+})();
+</script>
 </body>
 </html>
