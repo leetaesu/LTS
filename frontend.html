@@ -47,11 +47,22 @@
 </section>
 
 <section class="section">
-  <div class="eyebrow">주요 프로젝트</div>
-  <h2 class="h2">대표 작업</h2>
-  <p class="lead">15개 회사의 대표 작업을 최근순으로, 맡은 역할과 결과 중심으로 정리했습니다.</p>
-  <div class="grid3" style="margin-top:24px">
-  <article class="card work fe" data-t="fe">
+  <div class="head">
+    <div>
+      <div class="eyebrow">주요 프로젝트</div>
+      <h2 class="h2">대표 작업</h2>
+      <p class="lead">15개 회사의 대표 작업을 최근순으로, 맡은 역할과 결과 중심으로 정리했습니다.</p>
+    </div>
+    <div class="chips" data-filter-group="#fe-works-grid">
+      <button class="chip on" data-f="all" type="button">전체 17</button>
+      <button class="chip" data-f="spa" type="button">Vue · SPA 5</button>
+      <button class="chip" data-f="visual" type="button">시각화 · 모션 5</button>
+      <button class="chip" data-f="auto" type="button">빌드 · 자동화 5</button>
+      <button class="chip" data-f="web" type="button">게임 · 웹 표준 6</button>
+    </div>
+  </div>
+  <div class="grid3" id="fe-works-grid" style="margin-top:24px">
+  <article class="card work fe" data-t="spa visual">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/pension-thumb.jpg" alt="Vue 3 퇴직연금 서비스 프론트 구조 설계" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/daou.png" alt="다우기술 · 키움증권 퇴직연금"></div>
     <div class="work__body">
       <div class="work__meta"><span>다우기술 · 키움증권 퇴직연금</span><span>2025.07 – 2026.12 (재직중)</span></div>
@@ -61,7 +72,7 @@
       <div class="tags"><span class="tag">Vue 3</span><span class="tag">JavaScript</span><span class="tag">Dart Sass</span><span class="tag">BEM</span><span class="tag">AgGrid</span><span class="tag">Highcharts</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="spa">
     <div class="work__img demo thumb sq"><img src="assets/images/portfolio/brand/ezwel-thumb.jpg" alt="Vue 3 + TypeScript SPA 화면 개발" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/ezwel.png" alt="플그림 · 현대이지웰 차세대"></div>
     <div class="work__body">
       <div class="work__meta"><span>플그림 · 현대이지웰 차세대</span><span>2025.01 – 2025.06</span></div>
@@ -71,17 +82,17 @@
       <div class="tags"><span class="tag">Vue 3</span><span class="tag">TypeScript</span><span class="tag">Composition API</span><span class="tag">SCSS</span><span class="tag">REST API</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="spa visual">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-nsp.png" alt="데이터 시각화 컴포넌트와 Vue 3 SPA" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/samsung.png" alt="삼성 R&amp;D 캠퍼스 · 삼성 글로벌 쇼핑몰(NSP)"></div>
     <div class="work__body">
-      <div class="work__meta"><span>삼성 R&amp;D 캠퍼스 · 삼성 글로벌 쇼핑몰(NSP)</span><span>2024.10 – 2025.01</span></div>
+      <div class="work__meta"><span>삼성 R&amp;D · 글로벌 쇼핑몰(NSP)</span><span>2024.10 – 2025.01</span></div>
       <h3>데이터 시각화 컴포넌트와 Vue 3 SPA</h3>
       <p>고도화된 비즈니스 데이터를 위한 커스텀 차트와 캘린더 컴포넌트를 직접 제작했습니다.</p>
       <ul><li>기획서 기반 반응형 UI 설계, SCSS 컴포넌트 구조화, 웹 표준·접근성 적용</li><li>Highcharts와 자체 시각화 로직으로 비주얼 컴포넌트 최적화</li><li>Git 기반 협업 환경에서 퍼블리싱-개발 연동 전 과정 주도</li></ul>
       <div class="tags"><span class="tag">Vue 3</span><span class="tag">JavaScript</span><span class="tag">Highcharts</span><span class="tag">SCSS</span><span class="tag">Git</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="spa auto">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/crypto-thumb.png" alt="한 번 만들어 모바일·PC·모드에 모두 쓰는 UI 시스템" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/kiwoom.png" alt="키움증권 · 가상화폐 거래소 (MTS/WTS)"></div>
     <div class="work__body">
       <div class="work__meta"><span>키움증권 · 가상화폐 거래소 (MTS/WTS)</span><span>2022.04 – 2024.09</span></div>
@@ -91,7 +102,7 @@
       <div class="tags"><span class="tag">SCSS</span><span class="tag">ES6</span><span class="tag">Gulp</span><span class="tag">Vanilla JS</span><span class="tag">Vue</span><span class="tag">Git</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="visual">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/ranking-thumb.jpg" alt="실시간 데이터 차트 인터랙션" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/kiwoom.png" alt="키움증권 · 영웅전 랭킹 시스템"></div>
     <div class="work__body">
       <div class="work__meta"><span>키움증권 · 영웅전 랭킹 시스템</span><span>2022.04 – 2024.09</span></div>
@@ -101,7 +112,7 @@
       <div class="tags"><span class="tag">Highcharts</span><span class="tag">Gulp</span><span class="tag">SCSS</span><span class="tag">ES6</span><span class="tag">2D·3D 인터랙션</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="visual">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/character-thumb.jpg" alt="캐릭터 애니메이션 16종" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/kiwoom.png" alt="키움증권 · 종목톡"></div>
     <div class="work__body">
       <div class="work__meta"><span>키움증권 · 종목톡</span><span>2022.04 – 2024.09</span></div>
@@ -111,7 +122,7 @@
       <div class="tags"><span class="tag">Lottie</span><span class="tag">CSS3 Animation</span><span class="tag">JavaScript</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="auto">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/promo-thumb.png" alt="비개발자가 직접 만드는 기획전" loading="lazy"><img class="work__logo big" src="assets/images/portfolio/brand/tricycle.png" alt="트라이씨클 · 기획전 템플릿 자동화"></div>
     <div class="work__body">
       <div class="work__meta"><span>트라이씨클 · 기획전 템플릿 자동화</span><span>2020.05 – 2022.03</span></div>
@@ -121,7 +132,7 @@
       <div class="tags"><span class="tag">Gulp</span><span class="tag">SCSS</span><span class="tag">JavaScript</span><span class="tag">Parallax</span><span class="tag">Video.js (HLS)</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="spa auto">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-platform.png" alt="Angular · Vue 운영 사이트와 관리자 시스템" loading="lazy"><img class="work__logo big" src="assets/images/portfolio/brand/tricycle.png" alt="트라이씨클 · 차세대 웹 플랫폼 (FO/BO/SCM)"></div>
     <div class="work__body">
       <div class="work__meta"><span>트라이씨클 · 차세대 웹 플랫폼 (FO/BO/SCM)</span><span>2020.05 – 2022.03</span></div>
@@ -131,7 +142,7 @@
       <div class="tags"><span class="tag">Angular</span><span class="tag">Vue</span><span class="tag">Bootstrap</span><span class="tag">Gulp</span><span class="tag">JavaScript</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="auto">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-sknc.png" alt="Ionic 3 · Angular 하이브리드 앱 UI 개선" loading="lazy"><img class="work__logo" src="assets/images/company/cp4.jpg" alt="SK C&amp;C · 하이브리드 웹앱"></div>
     <div class="work__body">
       <div class="work__meta"><span>SK C&amp;C · 하이브리드 웹앱</span><span>2019.11 – 2020.02</span></div>
@@ -141,7 +152,7 @@
       <div class="tags"><span class="tag">Ionic 3</span><span class="tag">Angular</span><span class="tag">REST API</span><span class="tag">반응형</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="visual">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-hanamicron.png" alt="공장 데이터를 한눈에 보는 웹 UI" loading="lazy"><img class="work__logo" src="assets/images/company/cp5.jpg" alt="하나마이크론 · 스마트팩토리"></div>
     <div class="work__body">
       <div class="work__meta"><span>하나마이크론 · 스마트팩토리</span><span>2019.07 – 2019.11</span></div>
@@ -151,7 +162,7 @@
       <div class="tags"><span class="tag">Bootstrap</span><span class="tag">REST API</span><span class="tag">차트 시각화</span><span class="tag">반응형</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-games.png" alt="상용 게임 공식 사이트 18개" loading="lazy"><img class="work__logo" src="assets/images/portfolio/brand/joycity.png" alt="조이시티 · 스마일게이트"></div>
     <div class="work__body">
       <div class="work__meta"><span>조이시티 · 스마일게이트</span><span>2016.12 – 2019.07</span></div>
@@ -161,7 +172,7 @@
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">jQuery</span><span class="tag">Parallax</span><span class="tag">Bootstrap · Less</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="auto">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-naver.png" alt="네이버 예약 서비스 웹 운영" loading="lazy"><img class="work__logo" src="assets/images/company/cp8.jpg" alt="네이버 · 예약 서비스"></div>
     <div class="work__body">
       <div class="work__meta"><span>네이버 · 예약 서비스</span><span>2016.07 – 2016.11</span></div>
@@ -171,7 +182,7 @@
       <div class="tags"><span class="tag">Angular</span><span class="tag">Bootstrap</span><span class="tag">Less</span><span class="tag">Gulp · Grunt</span><span class="tag">Git</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-specupad.png" alt="상용 웹사이트 리뉴얼과 퍼블리싱 가이드" loading="lazy"><img class="work__logo" src="assets/images/company/cp9.jpg" alt="스펙업애드 · 상용 사이트 리뉴얼"></div>
     <div class="work__body">
       <div class="work__meta"><span>스펙업애드 · 상용 사이트 리뉴얼</span><span>2016.01 – 2016.07</span></div>
@@ -181,7 +192,7 @@
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">반응형</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-hankook.png" alt="뉴스 포털 리뉴얼과 운영 퍼블리싱" loading="lazy"><img class="work__logo" src="assets/images/company/cp10.jpg" alt="한국일보 · 동그라미"></div>
     <div class="work__body">
       <div class="work__meta"><span>한국일보 · 동그라미</span><span>2015.06 – 2015.12</span></div>
@@ -191,7 +202,7 @@
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">반응형</span><span class="tag">웹 접근성</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-hanaro.png" alt="커머스 리뉴얼과 앱·웹 공통 UI" loading="lazy"><img class="work__logo" src="assets/images/company/cp12.jpg" alt="하나로드림 · 돈버는쇼핑"></div>
     <div class="work__body">
       <div class="work__meta"><span>하나로드림 · 돈버는쇼핑</span><span>2012.12 – 2013.12</span></div>
@@ -201,7 +212,7 @@
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">모바일 UI</span><span class="tag">컴포넌트화</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-mprd.png" alt="다양한 산업의 브랜드 웹사이트 구축" loading="lazy"><img class="work__logo" src="assets/images/company/cp14.jpg" alt="mprd+ · 브랜드 사이트 제작"></div>
     <div class="work__body">
       <div class="work__meta"><span>mprd+ · 브랜드 사이트 제작</span><span>2011.01 – 2012.02</span></div>
@@ -211,7 +222,7 @@
       <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">웹 표준</span><span class="tag">웹 접근성</span></div>
     </div>
   </article>
-  <article class="card work fe" data-t="fe">
+  <article class="card work fe" data-t="web">
     <div class="work__img demo thumb"><img src="assets/images/portfolio/brand/wk-briers.png" alt="웹접근성 인증 대상 사이트 구축" loading="lazy"><img class="work__logo" src="assets/images/company/cp15.jpg" alt="브라이어스 · 공공·문화 사이트"></div>
     <div class="work__body">
       <div class="work__meta"><span>브라이어스 · 공공·문화 사이트</span><span>2009.12 – 2011.01</span></div>
@@ -246,7 +257,7 @@
   </div>
 </section>
 </main>
-<footer><div class="wrap"><span>이태수 포트폴리오</span><span>프론트엔드 15년 · AI 업무 자동화</span></div></footer>
+<footer><div class="wrap"><span>이태수 포트폴리오 · 프론트엔드 15년 · AI 에이전트 8종</span><a class="back-top" href="#main">맨 위로 ↑</a></div></footer>
 <script src="assets/js/portfolio.js"></script>
 </body>
 </html>
